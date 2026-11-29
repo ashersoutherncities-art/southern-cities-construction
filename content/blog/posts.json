@@ -2048,5 +2048,99 @@
         "text": "Before releasing the order, confirm five things: drawing revision, approved item list, delivered total, receiving contact and date. Get those in writing and keep them with the quote."
       }
     ]
+  },
+  {
+    "slug": "roof-wall-flashing-replacement-bids-north-carolina-rehab",
+    "title": "Roof meets siding? What to put in a North Carolina reroof bid",
+    "excerpt": "Compare step flashing, kick-out diverters, siding work and hidden damage before signing an asphalt-shingle reroof proposal.",
+    "category": "Rehab Planning",
+    "audience": "Investors · Owners",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-2.jpg",
+    "status": "published",
+    "tags": [
+      "roofing",
+      "flashing",
+      "water management",
+      "rehab bids",
+      "North Carolina"
+    ],
+    "takeaway": "Put one contractor in charge of the whole roof-to-wall transition, and get photos before the siding covers it.",
+    "sources": [
+      {
+        "title": "Building America Solution Center: Roof-wall flashing in existing homes",
+        "url": "https://basc.pnnl.gov/resource-guides/flashing-roof-wall-intersections-existing-homes"
+      },
+      {
+        "title": "Building America Solution Center: Step and kick-out flashing",
+        "url": "https://basc.pnnl.gov/resource-guides/step-and-kick-out-flashing-roof-wall-intersections"
+      },
+      {
+        "title": "Building America Solution Center: Identifying missing roof and wall flashing",
+        "url": "https://basc.pnnl.gov/diy-guides/look-missing-roof-and-wall-flashing"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two bids can cover the same asphalt-shingle roof and leave you with very different work where the roof meets siding. One crew may plan to reuse whatever metal it finds. Another may include opening the sidewall, replacing the flashing and putting the siding back. If your North Carolina rehab has a lower roof against a taller wall, settle that difference before you compare the totals."
+      },
+      {
+        "type": "heading",
+        "text": "1. Have bidders mark the transitions they are pricing"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask each roofer to mark the sloped sidewalls on photos or a roof sketch. Common places to look are where a porch or garage roof meets the house and where the main roof runs alongside a dormer. Ask them to label where the water exits each run and what it drains into. This is a contractor assessment, not a reason for the owner to climb the roof."
+      },
+      {
+        "type": "paragraph",
+        "text": "Step flashing protects the sloped seam along the wall. Kick-out flashing is the diverter at the bottom of that seam; it sends runoff away from the wall, typically into a gutter where there is one. A new gutter does not answer how water gets into it. The Building America Solution Center’s existing-home guide also recommends checking the wall near the eave for deterioration if the kick-out was missing."
+      },
+      {
+        "type": "heading",
+        "text": "2. Price the siding work and the water path together"
+      },
+      {
+        "type": "paragraph",
+        "text": "The wall’s drainage layer sits behind the siding. The new roof flashing needs to tie into that layer so water drains outward rather than getting trapped behind the cladding. Ask the roofer to describe how the crew will access enough of the wall to inspect and make that connection. If the bid proposes leaving the siding untouched or reusing flashing, ask what the contractor can inspect, how the tie-in will be verified and what would trigger opening the wall."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Roofing: List removal and replacement, or any proposed reuse, for step flashing and kick-out diverters by location.",
+          "Wall: List siding and trim access, tie-in to the existing drainage layer, reinstatement, and any finish work or matching exclusions.",
+          "Gutter: Say who adjusts or reinstalls the gutter and who confirms water is directed away from the wall.",
+          "Responsibility: If roofing and siding are separate contracts, name who owns the transition and who checks it before it is covered."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "3. Separate hidden damage from known work"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the scope already requires siding to be opened, price that work in the base bid. Concealed rot is a separate unknown. Ask for a unit price or a clear pricing method for anticipated repairs, a photo and quantity before approval, and a named decision-maker if damage is more extensive. Have the contractor identify how the exposed area will be protected while you decide."
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, suppose one bid says “replace flashing as needed” and the other includes two sidewall runs, two kick-outs, siding reinstatement and inspection photos. Ask the first bidder to price that same list, with concealed damage separately, before deciding which bid is lower. Neither bid should be assumed to cover work it does not describe."
+      },
+      {
+        "type": "heading",
+        "text": "4. Put the photo check on the schedule"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for photos of the existing condition once exposed, the flashing and drainage-layer connection before the siding goes back, and the finished outlet at the gutter or other discharge point. Set the checkpoint before the crew starts so someone knows when to review the photos. If a detail differs from the written scope, resolve it while the area is still accessible. Photos document the work; they do not replace any applicable inspections or the contractor’s responsibility to follow current requirements and product instructions."
+      },
+      {
+        "type": "callout",
+        "title": "Ask before signing",
+        "text": "Which roof-wall runs are included, who restores the siding, what happens if the crew finds damage, and what will I see before it is covered? Get all four answers in writing."
+      }
+    ],
+    "publishedAt": "2026-11-29T16:49:05.834Z"
   }
 ]
