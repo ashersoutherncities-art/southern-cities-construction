@@ -2142,5 +2142,99 @@
       }
     ],
     "publishedAt": "2026-11-29T16:49:05.834Z"
+  },
+  {
+    "slug": "bathroom-exhaust-fan-bid-checklist-north-carolina-remodel",
+    "title": "Replacing a bathroom exhaust fan? What to put in a North Carolina remodel bid",
+    "excerpt": "Compare the duct route, exterior vent, controls and airflow test before accepting a bathroom fan bid. A new fan alone may leave the old problem in place.",
+    "category": "Rehab Planning",
+    "audience": "Investors \u00b7 Owners",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/airbnb-bath-1.jpg",
+    "status": "published",
+    "tags": [
+      "bathroom remodel",
+      "exhaust fan",
+      "ventilation",
+      "contractor bids",
+      "North Carolina"
+    ],
+    "takeaway": "Price the whole exhaust path, from the bathroom grille to the outdoor vent, and agree on how airflow will be verified.",
+    "sources": [
+      {
+        "title": "Building America Solution Center: Bathroom Exhaust Fans",
+        "url": "https://basc.pnnl.gov/resource-guides/bathroom-exhaust-fans"
+      },
+      {
+        "title": "Building America Solution Center: Pre-Retrofit Assessment of Ventilation Systems",
+        "url": "https://basc.pnnl.gov/information/pre-retrofit-assessment-ventilation-systems"
+      },
+      {
+        "title": "ENERGY STAR: Ventilation Fans Key Product Criteria",
+        "url": "https://www.energystar.gov/products/ventilation_fans/key_product_criteria"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two bids can both say \u201creplace bath fan\u201d and describe different jobs. One contractor might reuse the duct and replace only the fan. The other might trace the duct, add an outdoor vent and patch the ceiling. The prices are not comparable until you know which work each includes."
+      },
+      {
+        "type": "heading",
+        "text": "1. Find out where the old fan actually exhausts"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the bidder to identify the exterior outlet and document what they can see of the route. In an older home, parts of the duct may be concealed above a finished ceiling or between floors. An audible motor does not tell you where the air goes. The U.S. Department of Energy\u2019s Building America Solution Center recommends exhausting bathroom air outdoors rather than into an attic, crawlspace or floor cavity."
+      },
+      {
+        "type": "paragraph",
+        "text": "Have the bidder state whether the old duct is verified for reuse, visibly unsuitable, or still unverified. If it is unverified, ask for the price and timing of an investigation, plus a separate reroute option. Agree who approves that option before anyone opens finished surfaces."
+      },
+      {
+        "type": "heading",
+        "text": "2. Price the full route and name the person responsible for each part"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Fan: identify the proposed model, sound rating, control and expected operating mode. Ask whether the existing fan also provides whole-home ventilation before replacing it or changing its controls.",
+          "Duct: state whether it is new or reused, where it runs, and which concealed portions have not been verified. The installer should check routing and duct size against the selected fan\u2019s instructions.",
+          "Exterior outlet: identify whether the bid includes a wall or roof outlet and who handles the siding or roofing repair and weatherproofing around the opening.",
+          "Electrical and finishes: state who handles power and controls, ceiling access, drywall patching, painting and cleanup. Ask the local permitting office which permits or inspections apply before work starts."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Compare bids on the same assumptions",
+        "text": "If one bid assumes reuse and another includes a new route, ask both contractors to price the same verified reuse scenario and the same reroute option. A lower number for a narrower job is not necessarily a better price."
+      },
+      {
+        "type": "heading",
+        "text": "3. Put airflow and controls on the handoff checklist"
+      },
+      {
+        "type": "paragraph",
+        "text": "Fan labels show airflow measured under test conditions, in cubic feet per minute. The installed airflow can be lower because of the duct and exterior outlet. ENERGY STAR also publishes sound criteria in sones. Use both ratings to compare equipment, but do not use the label as proof that the installed system works as intended."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the contractor to state the project\u2019s airflow target and price a measurement at handoff. Have them record the measured flow, fan speed and test method. Ask for pictures of the outdoor outlet and work that will be concealed, and a demonstration of the switch or timer. If the fan is part of whole-home ventilation, have the qualified installer confirm that operating mode too."
+      },
+      {
+        "type": "heading",
+        "text": "Example: an upstairs bathroom under a finished room"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose the old fan runs, but neither bidder can verify where the duct ends. Rather than picking a fan based on the existing opening, ask both bidders for a base price that states the assumptions and a separately priced option for a new exterior route. Have each explain where ceiling or wall repairs would be needed and what must be checked before finishes go back. This makes the uncertainty visible before you commit."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is a bid-comparison checklist, not an installation design or a statement of the code requirements for a particular property. Have your contractor verify the route, equipment instructions and applicable requirements before committing to the scope."
+      }
+    ],
+    "publishedAt": "2026-11-30T16:35:14.558Z"
   }
 ]
