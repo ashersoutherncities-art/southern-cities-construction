@@ -2236,5 +2236,102 @@
       }
     ],
     "publishedAt": "2026-11-30T16:35:14.558Z"
+  },
+  {
+    "slug": "wet-crawl-space-encapsulation-bid-north-carolina",
+    "title": "Wet crawl space? What to price before encapsulating a North Carolina rehab",
+    "excerpt": "Separate drainage, repairs and humidity control before comparing crawl space bids. Get the water source, trade handoffs and closeout checks in writing.",
+    "category": "Rehab Planning",
+    "audience": "Investors \u00b7 Owners",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "crawl space",
+      "drainage",
+      "encapsulation",
+      "rehab budget",
+      "North Carolina"
+    ],
+    "takeaway": "A liner controls moisture from the ground. First identify where liquid water comes from, then price drainage, repairs and the closed crawl space separately.",
+    "sources": [
+      {
+        "title": "Building America Solution Center: Pre-Retrofit Assessment of Crawlspaces and Basements",
+        "url": "https://basc.pnnl.gov/information/pre-retrofit-assessment-crawlspaces-and-basements"
+      },
+      {
+        "title": "Building America Solution Center: Water Management of Existing Crawlspace Floor",
+        "url": "https://basc.pnnl.gov/resource-guides/water-management-existing-crawlspace-floor"
+      },
+      {
+        "title": "U.S. Environmental Protection Agency: Moisture Control Guidance",
+        "url": "https://www.epa.gov/indoor-air-quality-iaq/moisture-control-guidance-building-design-construction-and-maintenance-0"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "If a seller\u2019s crawl space has standing water, an estimate for encapsulation alone does not tell you what the repair will cost. A ground liner can limit moisture coming from exposed soil. It will not repair a leaking pipe or stop rain from flowing through a low access opening. Identify the water source before accepting a fixed price for the finished space or underwriting the property as if the problem is solved."
+      },
+      {
+        "type": "heading",
+        "text": "Start with a water-source map"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask the inspection team for dated photos and a simple sketch: where water collected, what sits above it, where the roof drains, and where the ground slopes toward the house. Record whether it had recently rained. A dry visit does not rule out seasonal water, and a stain does not identify the current source. Ask what would confirm or disprove each explanation."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Wet near an exterior corner after rain: trace the gutter, downspout and surface runoff at that corner, including where the water leaves the property or enters an approved drainage system.",
+          "Wet below a bathroom, water heater or air handler: have the relevant trade check supply piping, drains or condensate rather than buying drainage work on location alone.",
+          "Persistent pooling or water along the lower wall after obvious sources are ruled out: have a qualified contractor evaluate subsurface drainage, groundwater and whether there is a suitable discharge point.",
+          "Broad dampness without pooling: ask for humidity and material-moisture readings and an assessment of exposed soil and condensation. Do not assume those symptoms explain a separate leak."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ask for three separately priced scopes"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Water control: list the diagnosed source, the proposed correction and where the water goes. If a drain or pump is proposed, ask what is included for discharge, electrical work, testing and ongoing service.",
+          "Damage and access: list soft wood, deteriorated supports, leaking services and pest evidence for the appropriate trades to assess. Get a defined allowance or unit price for concealed work and written approval before it expands.",
+          "Crawl space conversion: define the liner seams, wall and pier connections, access door, insulation and humidity-control strategy. Ask how equipment remains serviceable and how pest inspection access is preserved."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Before changing vents or moving the insulation boundary, ask the contractor and local building or floodplain office what applies to the property. Flag flood openings and fuel-burning equipment for review; do not treat either as a routine part of sealing. This is a bid checklist, not a statement that every house needs to be converted."
+      },
+      {
+        "type": "heading",
+        "text": "Use a stop point before the work is covered"
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, suppose a contractor sees water under a bathroom and a separate wet corner by a downspout. Price the plumbing investigation and exterior drainage correction separately. Require photos and a recheck before covering the evidence. If rain is needed to test the exterior correction, agree on who returns, what counts as a satisfactory check and what remains open meanwhile. That avoids making one trade responsible for a leak it never priced."
+      },
+      {
+        "type": "heading",
+        "text": "Close out on evidence, not the look of the liner"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Collect before-and-after photos, the discharge location, and any pump or humidity-control equipment test results included in the scope.",
+          "Get the location and baseline for moisture readings and a written plan for checking again after rain or when seasonal moisture is expected.",
+          "Document which items are still open, who owns each one, and what proof is needed before the next payment or before dependent floor repairs proceed."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For your rehab budget, carry separate lines for water-source correction, damage repairs and any closed crawl space work. If you cannot verify the source before closing, keep the uncertainty in the deal analysis instead of treating the liner quote as the total."
+      }
+    ],
+    "publishedAt": "2026-12-01T16:54:12.085Z"
   }
 ]
