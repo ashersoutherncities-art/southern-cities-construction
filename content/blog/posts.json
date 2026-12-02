@@ -2333,5 +2333,91 @@
       }
     ],
     "publishedAt": "2026-12-01T16:54:12.085Z"
+  },
+  {
+    "slug": "attic-access-insulation-bid-checklist-north-carolina",
+    "title": "Attic insulation bids: Who is sealing the hatch?",
+    "excerpt": "Compare insulation bids by asking who owns the attic hatch, pull-down stairs, framing gaps and closeout checks before the new insulation goes in.",
+    "category": "Rehab Planning",
+    "audience": "Investors · Owners",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-3.jpg",
+    "status": "published",
+    "tags": [
+      "attic insulation",
+      "air sealing",
+      "attic access",
+      "rehab bids",
+      "North Carolina"
+    ],
+    "takeaway": "Price the attic access as its own line item. Ask who seals the frame, who insulates the opening and how you will verify that the finished access still operates.",
+    "sources": [
+      {
+        "title": "ENERGY STAR: Sealing the Attic Hatch or Door",
+        "url": "https://www.energystar.gov/saveathome/seal_insulate/do-it-yourself-guide/sealing-air-leaks-attic/attic-hatch-or-door"
+      },
+      {
+        "title": "U.S. Department of Energy: Air Sealing Attic Access",
+        "url": "https://bsesc.energy.gov/energy-basics/air-sealing-attic-access"
+      },
+      {
+        "title": "U.S. Department of Energy: Air Sealing Existing Attics",
+        "url": "https://bsesc.energy.gov/energy-basics/air-sealing-existing-attics"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two insulation bids can quote the same attic area and insulation level while leaving very different work behind at the entry. A pull-down stair in a conditioned hallway, for example, can sit between the living space and an unconditioned attic. Insulating the attic floor does not necessarily insulate that stair opening or seal the gaps around its frame. Ask bidders to show exactly where their work stops."
+      },
+      {
+        "type": "heading",
+        "text": "Find the boundary before comparing prices"
+      },
+      {
+        "type": "paragraph",
+        "text": "Have the contractor identify whether the space above or beyond the opening is inside or outside the home's conditioned enclosure. In a typical vented attic, that boundary is usually at the ceiling below. A finished upper level can also have a knee-wall door into an unconditioned side attic. Do not assume every door or hatch has the same detail. If the project will move the insulation boundary to the roofline, clarify the assembly first and price the access to match."
+      },
+      {
+        "type": "heading",
+        "text": "Make the access a separate bid line"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Inventory each opening. Record the type, location and dimensions and whether the existing hatch, frame, ladder or door can remain.",
+          "Separate the two seals. Ask how the fixed frame will be sealed to the surrounding ceiling or wall, and how the movable panel or cover will seal when closed. Specify which trade owns each connection.",
+          "Name the insulation. Ask what cover or panel is proposed, the product or assembly's stated insulation value, and how the installer will keep loose-fill insulation out of the opening if applicable.",
+          "Keep the access usable. Confirm that the lid, hinges, latch or stairs will work after the insulation is installed and that the equipment and service path remain accessible. Carry any damaged ladder, framing repair or new opening separately.",
+          "Ask about exclusions. Confirm who handles clearance concerns near heat-producing equipment or flues, and who checks the applicable requirements with the local inspections office when the scope changes. Do not assume generic sealants or covers are appropriate at those locations."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Compare the same work, not just the same square footage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose Bid A includes blowing insulation across the attic but excludes access work. Bid B includes the same field insulation plus an insulated stair cover, a seal at the movable opening and a sealed frame perimeter. Instead of treating the price gap as a labor premium, ask A to add those items and ask B what stair repairs are excluded. If the ladder is sound, price repairs as an alternate rather than bundling an assumed replacement into both bids."
+      },
+      {
+        "type": "heading",
+        "text": "Verify the parts you cannot see later"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Before the insulation hides the fixed connections, get dated photos showing the frame perimeter and the surrounding attic floor or wall. Ask for labeled photos if there is more than one opening.",
+          "At handoff, have the installer demonstrate that the opening closes securely, the gasket makes contact as intended, and the stairs or panel operate without interference.",
+          "Record the installed product and any open items. If diagnostic testing was included, ask for the results; a photo of a cover is evidence of installation, not a measured whole-home air leakage result."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For a North Carolina rehab estimate, carry access work next to the attic insulation line, not under an unspecified trim allowance. Get a separate allowance for damaged framing or a worn ladder if the inspection leaves questions. This checklist helps compare scopes; it does not set the insulation or permit requirements for a particular property."
+      }
+    ],
+    "publishedAt": "2026-12-02T16:57:30.299Z"
   }
 ]
