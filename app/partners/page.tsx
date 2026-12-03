@@ -137,6 +137,7 @@ export default function PartnersPage() {
   const [form, setForm] = useState<FormState>(initial);
   const [submitting, setSubmitting] = useState(false);
   const [submitted, setSubmitted] = useState(false);
+  const [missingUploads, setMissingUploads] = useState<string[]>([]);
   const [error, setError] = useState('');
   const [docs, setDocs] = useState<{ license_doc: File | null; coi_doc: File | null; w9_doc: File | null }>({
     license_doc: null, coi_doc: null, w9_doc: null,
@@ -209,6 +210,8 @@ export default function PartnersPage() {
         const d = await res.json().catch(() => ({}));
         throw new Error(d.error || 'Unable to submit application.');
       }
+      const receipt: { missingUploads?: string[] } = await res.json();
+      setMissingUploads(receipt.missingUploads || []);
       setSubmitted(true);
       setForm(initial);
       setDocs({ license_doc: null, coi_doc: null, w9_doc: null });
@@ -429,6 +432,7 @@ export default function PartnersPage() {
             <p className="mt-4 text-stone-500 leading-relaxed">
               Every field helps us decide whether there is a clean fit. Applications typically receive a response within three business days.
             </p>
+            {!submitted && <a href="#approval-documents" className="mt-3 inline-block text-sm font-semibold text-navy underline">View the documents requested for contractor approval</a>}
           </div>
 
           {submitted ? (
@@ -442,6 +446,9 @@ export default function PartnersPage() {
               <p className="mt-3 text-stone-600 leading-relaxed max-w-xl mx-auto">
                 Our team reviews every application personally. Expect a response within three business days from orders@southerncitiesconstruction.com. If we need additional documentation, we will ask for it in the reply.
               </p>
+              {missingUploads.length > 0 && <p role="alert" className="mt-4 text-sm font-semibold text-amber-800">
+                Your application is saved. These files still need to reach our reviewer: {missingUploads.join(', ')}. Contact your project manager to arrange a private upload.
+              </p>}
               <div className="mt-7 flex flex-col sm:flex-row gap-3 justify-center">
                 <Link
                   href="/services"
@@ -686,8 +693,10 @@ export default function PartnersPage() {
 
               {/* Documents */}
               <fieldset className="space-y-4">
-                <h3 className="text-lg font-bold text-navy">Documents <span className="text-sm font-normal text-stone-400">(optional — speeds up your review)</span></h3>
-                <p className="text-sm text-stone-500">Upload your license, certificate of insurance (COI), and W-9 if you have them handy — PDF or a clear photo. You can also send them after we reach out.</p>
+                <h3 id="approval-documents" className="scroll-mt-24 text-lg font-bold text-navy">Documents for contractor approval</h3>
+                <p className="text-sm text-stone-600">If Southern Cities requested documents for a job, upload a W-9, a current certificate of insurance, and any license required for the trades you plan to take. Enter your workers’ compensation status in the insurance section above. Use a PDF or clear photo for each upload.</p>
+                <p className="text-sm text-stone-600">One set covers all requested trades. If we already approved a current document, identify it in the notes above and upload only missing or updated files. Our team reviews submissions before approving a contractor for work.</p>
+                <p className="text-sm text-stone-500">Submitting an initial application? You can start it now and provide documents when requested.</p>
                 <div className="grid gap-4 sm:grid-cols-3">
                   {([['license_doc', 'Contractor license'], ['coi_doc', 'Certificate of insurance'], ['w9_doc', 'W-9']] as const).map(([field, label]) => (
                     <div key={field}>
