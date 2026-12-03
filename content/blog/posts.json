@@ -2419,5 +2419,97 @@
       }
     ],
     "publishedAt": "2026-12-02T16:57:30.299Z"
+  },
+  {
+    "slug": "moving-laundry-dryer-vent-scope-north-carolina",
+    "title": "Moving the laundry room? Price the dryer vent before you move the walls",
+    "excerpt": "Compare laundry relocation bids by the dryer you plan to use, the exhaust route, who restores the wall and what gets checked before closeout.",
+    "category": "Rehab Planning",
+    "audience": "Investors · Owners",
+    "readTime": "4 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-3.jpg",
+    "status": "published",
+    "tags": [
+      "laundry relocation",
+      "dryer vent",
+      "remodel bids",
+      "North Carolina"
+    ],
+    "takeaway": "Pick the dryer type and confirm where a vented model can exhaust before you approve the laundry layout. Put utility work, wall repair and testing into the bid.",
+    "sources": [
+      {
+        "title": "Building America Solution Center: Proper Clothes Dryer Venting",
+        "url": "https://basc.pnnl.gov/resource-guides/proper-clothes-dryer-venting"
+      },
+      {
+        "title": "GE Appliances: Installation Information for Exhaust Ducting",
+        "url": "https://products.geappliances.com/appliance/gea-support-search-content?contentId=21080"
+      },
+      {
+        "title": "Building America Solution Center: Ventless (Condensing) Clothes Dryers",
+        "url": "https://basc.pnnl.gov/resource-guides/ventless-condensing-clothes-dryers"
+      },
+      {
+        "title": "U.S. Fire Administration: Appliance and Electrical Fire Safety",
+        "url": "https://www.usfa.fema.gov/prevention/home-fires/prevent-fires/appliance-and-electrical/"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "An upstairs laundry closet can free up space downstairs. It can also turn a short dryer vent into a long run that crosses framing and needs a new hole through the exterior. Before you price cabinets or move walls, ask your contractor to draw the route from the selected dryer to the outside. If the route is impractical, the layout or the appliance choice may need to change."
+      },
+      {
+        "type": "heading",
+        "text": "Pick the appliance before you lock the layout"
+      },
+      {
+        "type": "paragraph",
+        "text": "Give bidders the model number or a clearly labeled model assumption. For a vented dryer, have them check the manufacturer’s permitted exhaust configuration, including the effect of bends and the terminal type. A tape-measure distance across the room is not enough. For a stacked unit or shallow closet, check the installed depth with hookups in place, the manufacturer’s clearances and any ventilation instructions for the closet. Make sure the appliance can be moved out for service."
+      },
+      {
+        "type": "paragraph",
+        "text": "Consider a ventless model when the outside route is difficult. Ask for a separate price based on that exact appliance, including its power needs and how it handles condensate. Some models use a tank; others can drain. If the old duct will be abandoned, specify who closes and weatherproofs the old opening."
+      },
+      {
+        "type": "heading",
+        "text": "Break the quote into four parts"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Exhaust route and termination. Ask for a sketch showing the permanent duct, the bends, the outside cap and the accessible connector behind the dryer. Have the bidder identify any existing duct they intend to reuse and how they will verify its route and condition.",
+          "Utility work. List the washer supply and drain, the dryer power or gas connection, and any needed service access separately. Identify the responsible trades and who will confirm applicable permits and inspections with the local inspections department.",
+          "Exterior and interior repairs. Name who owns the penetration, weatherproofing, siding or masonry repair, drywall and paint. If the proposed path interferes with structure, stop and resolve the routing or structural detail before authorizing any cuts.",
+          "Unknown conditions. If a chase is concealed, ask what the base bid assumes, what can be verified before award, and which alternate price applies if the main route will not work. Require written approval for scope changes before the work proceeds."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Compare the same finished job"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose one bid runs the duct straight out through an exterior laundry wall and restores the siding. Another puts the laundry in an interior closet with a longer route and leaves the exterior repair to you. Before comparing totals, ask the second bidder to verify that the specified dryer supports the proposed route and to price the omitted restoration. If you like the interior layout, compare its complete installed cost with a ventless alternate for that same closet."
+      },
+      {
+        "type": "heading",
+        "text": "Set two checks before calling it done"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Before concealment, ask for a dated route photo or sketch and confirmation of any required inspection. Check that the installer can point to the selected model’s instructions and explain how the installed route meets them.",
+          "At turnover, ask the installer to demonstrate the dryer with it pushed back to its normal position. For a vented model, verify that the connector is not crushed and that the outdoor flap opens when the dryer runs. That observation does not replace verifying the duct route or satisfying an inspection. Record who will clean and maintain the exhaust after handoff."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "A practical rule for NC rehabs",
+        "text": "Decide the model, exhaust route and exterior repair responsibility before approving the floor plan. If one is still unknown, keep it as a written allowance or alternate instead of assuming it is included."
+      }
+    ],
+    "publishedAt": "2026-12-03T16:09:34.480Z"
   }
 ]
