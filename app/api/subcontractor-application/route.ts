@@ -62,6 +62,12 @@ export async function POST(req: NextRequest) {
       return NextResponse.json({ error: 'Partner standards acknowledgement is required.' }, { status: 400 });
     }
 
+    for (const { file, label } of files) {
+      if (file.size > MAX_BYTES || !OK_TYPES.test(file.type || file.name)) {
+        return NextResponse.json({ error: label + ' needs a PDF or supported photo within the upload size limit.' }, { status: 400 });
+      }
+    }
+
     const projectTypesValue = Array.isArray(project_types) ? project_types : null;
 
     const { data: inserted, error: dbError } = await supabase
@@ -95,18 +101,29 @@ export async function POST(req: NextRequest) {
     // Upload any documents into the private bucket under this application's id.
     const documents: { label: string; path: string; name: string; type: string }[] = [];
     for (const { file, label } of files) {
-      if (file.size > MAX_BYTES || !OK_TYPES.test(file.type || file.name)) continue;
       const path = `${id}/${safe(label)}-${safe(file.name)}`;
-      const bytes = new Uint8Array(await file.arrayBuffer());
-      const { error: upErr } = await supabase.storage
-        .from('subcontractor-docs')
-        .upload(path, bytes, { contentType: file.type || 'application/octet-stream', upsert: true });
-      if (!upErr) documents.push({ label, path, name: file.name, type: file.type || '' });
-      else console.error('Doc upload failed:', label, upErr.message);
+      try {
+        const bytes = new Uint8Array(await file.arrayBuffer());
+        const { error } = await supabase.storage
+          .from('subcontractor-docs')
+          .upload(path, bytes, { contentType: file.type || 'application/octet-stream', upsert: true });
+        if (error) throw error;
+        documents.push({ label, path, name: file.name, type: file.type || '' });
+      } catch {
+        console.error('Application document upload failed', id, label);
+      }
     }
+    let reviewable = documents;
     if (documents.length) {
-      await supabase.from('subcontractor_applications').update({ documents }).eq('id', id);
+      try {
+        const { error } = await supabase.from('subcontractor_applications').update({ documents }).eq('id', id);
+        if (error) throw error;
+      } catch {
+        reviewable = [];
+        console.error('Application document index update failed', id);
+      }
     }
+    const missingUploads = files.map(f => f.label).filter(label => !reviewable.some(d => d.label === label));
 
     try {
       const botToken = process.env.TELEGRAM_BOT_TOKEN;
@@ -119,7 +136,8 @@ export async function POST(req: NextRequest) {
         if (license_type || license_number) text += `*License:* ${license_type || ''} ${license_number || ''} ${license_state ? `(${license_state})` : ''}\n`;
         if (insurance_carrier) text += `*Insurance:* ${insurance_carrier}${insurance_limits ? ` — ${insurance_limits}` : ''}\n`;
         text += `*Texts OK:* ${consent.granted ? 'yes' : 'no'}\n`;
-        text += `*Documents:* ${documents.length ? documents.map((d) => d.label).join(', ') : 'none uploaded'}\n`;
+        text += `*Documents:* ${reviewable.length ? reviewable.map((d) => d.label).join(', ') : 'none uploaded'}\n`;
+        if (missingUploads.length) text += `*Files requiring follow-up:* ${missingUploads.join(', ')}\n`;
         text += `\n👉 Review: https://platform.southerncitiesconstruction.com/vendors/${id}\n_Reply to:_ ${email}`;
         await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
           method: 'POST',
@@ -131,7 +149,7 @@ export async function POST(req: NextRequest) {
       console.error('Telegram notification failed:', notifyErr);
     }
 
-    return NextResponse.json({ success: true });
+    return NextResponse.json({ success: true, missingUploads });
   } catch (err) {
     console.error('Subcontractor application error:', err);
     return NextResponse.json({ error: 'Internal server error' }, { status: 500 });
