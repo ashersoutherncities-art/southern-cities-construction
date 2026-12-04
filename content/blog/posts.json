@@ -2511,5 +2511,108 @@
       }
     ],
     "publishedAt": "2026-12-03T16:09:34.480Z"
+  },
+  {
+    "slug": "shower-ledge-wall-bump-out-remodel-bid-north-carolina",
+    "title": "Adding a shower ledge? Price the wall and the lip separately",
+    "excerpt": "Use a dimensioned sketch to show what moves, what sticks out, and how the ledge ties into the shower waterproofing before two contractors price two different jobs.",
+    "category": "Rehab Planning",
+    "audience": "Investors · Owners",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-04T16:38:57.899Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "shower remodel",
+      "bathroom scope",
+      "tile bids",
+      "waterproofing",
+      "North Carolina"
+    ],
+    "takeaway": "A two-inch wall move and a two-inch ledge projection are different dimensions. Put both on the same sketch and price the waterproofing tie-in before approving the work.",
+    "sources": [
+      {
+        "title": "Schluter: KERDI-BOARD-SN installation details",
+        "url": "https://www.schluter.com/schluter-us/en_US/kerdi-board-sn-installation"
+      },
+      {
+        "title": "LATICRETE: HYDRO BAN Preformed Niche product and system information",
+        "url": "https://www.laticrete.com/products/hydro-ban-preformed-niche"
+      },
+      {
+        "title": "Mecklenburg County Code Enforcement: Permitting",
+        "url": "https://code.mecknc.gov/permitting"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A small shower detail can turn into two different bids. Ask one crew to “move the wall out and add a ledge,” and it may price a full wall shift plus a shelf. Another may keep the wall in place and price a shallow shelf only. Both can be reasonable readings of the same sentence. Neither tells you how much shower space you will have left."
+      },
+      {
+        "type": "heading",
+        "text": "1. Mark the old wall, the new wall and the lip"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for a quick plan view from above and a section through the ledge. Mark the original finished wall face, the proposed finished wall face and the front edge of the ledge. Draw an arrow showing which way the wall moves. If the move only applies below the ledge, show where the lower wall projects and where the upper wall stays. Use a fixed reference on the sketch, such as the opposite finished wall, so everyone measures in the same direction."
+      },
+      {
+        "type": "callout",
+        "title": "Illustration: two inches plus a lip",
+        "text": "If the finished wall face moves 2 inches into the shower and the lip extends another 1 inch beyond that new face, the lip ends up 3 inches inside the old wall line. That is an illustration, not a recommended dimension. If 2 inches was meant to include the lip, have the sketch show that instead."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Show the finished shower width at the ledge and anywhere that controls the door or entry.",
+          "Label the ledge height from the finished shower floor, its usable depth and length, and the projection and thickness of the lip.",
+          "Show whether each dimension is measured at rough framing or after the backer, waterproofing and finish are installed.",
+          "Trace what happens at the ends of the ledge: does it stop at the glass, meet another wall, or return into tile?"
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Decide whether you’re buying a shelf, a recessed niche or more wall"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the goal is simply somewhere to put shampoo, price the simplest detail that meets it. A surface shelf, a recessed niche and a framed ledge are not interchangeable. A shelf may preserve the existing wall line. A niche needs room in the wall. A bump-out changes the wall face and can affect the glass, trim, valve access or usable space on one side of the wall. Ask what needs to be confirmed about existing framing, pipes and wiring before the layout is final. Have the responsible trade or design professional review any structural or utility changes rather than assuming the wall can move."
+      },
+      {
+        "type": "heading",
+        "text": "3. Ask who owns the waterproofing connection"
+      },
+      {
+        "type": "paragraph",
+        "text": "The visible tile edge is not the whole detail. Before comparing bids, ask the tile contractor to name the waterproofing system and explain how the ledge top, face, corners and adjoining walls connect to it. Ask how the top will shed water into the shower and how the trim or cap will finish without trapping it. If the project uses a preformed niche instead, review the instructions for that specific product. Schluter shows framing support and system-specific seam treatment for its niche assembly; LATICRETE describes its niche as part of its own waterproofing system. Those documents are examples, not a substitute for the chosen assembly’s instructions."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Identify which existing tile and backing will come out and where the new work must tie into sound material.",
+          "Write down who provides and signs off on framing, waterproofing, tile and glass coordination.",
+          "Agree on the check before the detail is covered and who documents it. Confirm with the local building department which permits or inspections, if any, apply to the actual scope."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "4. Compare the work each price actually includes"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for the same sketch to be attached to both bids. Separate demolition and disposal, framing or carpentry, plumbing or electrical changes if applicable, waterproofing and tile, cap or edge trim, and any glass work or patching outside the shower. If a bidder cannot confirm the existing wall assembly before demo, record that unknown and agree on the stop point and how a change will be priced. A tile-only quote that excludes opening the wall and tying back into the existing assembly is not the same purchase as a complete rebuild."
+      },
+      {
+        "type": "callout",
+        "title": "One sentence to put on the bid request",
+        "text": "Show the old and new finished wall faces, the movement direction, the final lip projection and the remaining finished shower dimensions. Break out the work to move the wall, waterproof the ledge, finish the edges and adjust the glass if needed."
+      },
+      {
+        "type": "paragraph",
+        "text": "The right question is not whether two inches is a lot. It is what those two inches are measured from, what the lip adds, and which trade owns the details that change. Resolve those points before ordering glass or approving a fixed price."
+      }
+    ]
   }
 ]
