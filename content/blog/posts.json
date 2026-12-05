@@ -2614,5 +2614,95 @@
         "text": "The right question is not whether two inches is a lot. It is what those two inches are measured from, what the lip adds, and which trade owns the details that change. Resolve those points before ordering glass or approving a fixed price."
       }
     ]
+  },
+  {
+    "slug": "vinyl-plank-subfloor-prep-floor-transition-bid-north-carolina",
+    "title": "Comparing vinyl plank bids? Price what’s under the floor and where it stops",
+    "excerpt": "A North Carolina rehab and remodel checklist for comparing subfloor prep, doorway transitions and the limits of a flooring allowance.",
+    "category": "Rehab Planning",
+    "audience": "Investors · Owners",
+    "readTime": "4 min read",
+    "publishedAt": "2026-12-05T16:15:17Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/airbnb-kitchen.jpg",
+    "status": "published",
+    "tags": [
+      "luxury vinyl plank",
+      "subfloor preparation",
+      "flooring bid",
+      "remodel estimating",
+      "North Carolina"
+    ],
+    "takeaway": "Give every bidder the same flooring product and room map. Price visible prep, hidden repairs and transitions separately so a low plank price does not hide a different scope.",
+    "sources": [
+      {
+        "title": "Lifeproof rigid-core vinyl plank and tile: installation instructions and tolerances",
+        "url": "https://images.thdstatic.com/catalog/pdfImages/71/71ac0c4f-00e8-4fe8-b0f2-664ef317dea3.pdf"
+      },
+      {
+        "title": "COREtec: installation and product-specific guides",
+        "url": "https://coretecfloors.com/en-us/installation-maintenance"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two flooring bids can show the same square footage and still price two different jobs. One might include preparing the floor after demolition and finishing the doorway into the existing kitchen. The other might assume the floor is ready and exclude the transition. The plank price is easy to compare. Those assumptions are where the comparison usually breaks."
+      },
+      {
+        "type": "heading",
+        "text": "1. Give every bidder the same room map"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mark the rooms receiving new flooring, the rooms staying as they are, and each doorway between them. Call out closets, pantry floors, stairs and landings separately rather than letting a phrase such as “all downstairs” decide the scope. List who removes the existing flooring, hauls it away, moves furniture and handles baseboard. Ask for two quantities: the area being installed and the amount of material being ordered, including waste and any spare cartons you want to keep. Price the selected product by exact model or stock number, with an alternate on its own line."
+      },
+      {
+        "type": "heading",
+        "text": "2. Ask how the crew will decide whether the subfloor is ready"
+      },
+      {
+        "type": "paragraph",
+        "text": "The material under the old finish may not be visible until demolition. Ask the installer to name the substrate expected in each area, identify what can be measured now and show how they will verify the rest once it is exposed. Flatness concerns high and low spots over a stated span; the product may also set a separate limit on slope. A loose or moving subfloor is a different issue from a shallow dip. If the crew finds movement, soft spots or evidence of an active leak, pause that area and have the appropriate trade assess the cause before approving cosmetic prep."
+      },
+      {
+        "type": "callout",
+        "title": "Use the selected product’s instructions",
+        "text": "For example, one current Lifeproof installation guide lists a quarter inch over 10 feet for subfloor flatness along with separate slope and transition requirements. COREtec tells installers to use instructions specific to the product. Do not apply one guide’s numbers to every brand or model. A waterproof plank is not a fix for water coming through the floor."
+      },
+      {
+        "type": "heading",
+        "text": "3. Put the hidden work behind a clear approval step"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask each bidder for three lines: basic prep included in the base price, a stated allowance for conditions the contractor cannot see, and separate pricing or a written quote process for work beyond that allowance. An allowance should say what it covers and how it will be reconciled. If the installer finds wider damage after removal, ask for dated photos, the affected area and a written cost and schedule impact before extra work proceeds. Include a stop point before the first plank goes down so there is still time to make a decision."
+      },
+      {
+        "type": "heading",
+        "text": "4. Price the finish where new meets old"
+      },
+      {
+        "type": "paragraph",
+        "text": "For a kitchen staying in place, measure the proposed finished height next to the existing floor. Ask who supplies and installs the transition profile and how the crew will check door swing, trim and appliance clearance where affected. If the layout meets fixed cabinets or a built-in, ask how the floating floor will retain the movement space required by that product. Lifeproof’s cited guide describes treating fixed cabinets differently from movable items and calls for a transition between different floor-covering types. Follow the instructions for the actual plank and trim selected."
+      },
+      {
+        "type": "heading",
+        "text": "What to ask for before you sign"
+      },
+      {
+        "type": "list",
+        "items": [
+          "An exact product and room-by-room included area, with existing floors marked.",
+          "Separate prices for removal, basic prep, hidden-repair allowances, trim and transitions.",
+          "The product’s installation instructions and a plan for checking the exposed subfloor.",
+          "A written approval step for additional repairs or changes in finished height."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "This is a bid comparison checklist, not an installation specification or a repair diagnosis. Have the installer verify the selected product and actual site conditions before ordering or covering the floor."
+      }
+    ]
   }
 ]
