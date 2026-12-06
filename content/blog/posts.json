@@ -2704,5 +2704,95 @@
         "text": "This is a bid comparison checklist, not an installation specification or a repair diagnosis. Have the installer verify the selected product and actual site conditions before ordering or covering the floor."
       }
     ]
+  },
+  {
+    "slug": "deck-resurface-or-rebuild-bid-north-carolina",
+    "title": "Resurface or rebuild? What to check before pricing a North Carolina deck",
+    "excerpt": "Separate decking from structural repairs, verify the house connection, and give each bidder the same scope before you budget a deck rehab.",
+    "category": "Rehab Planning",
+    "audience": "Investors \u00b7 Owners",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-06T17:01:05Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/airbnb-exterior.jpg",
+    "status": "published",
+    "tags": [
+      "deck rehab",
+      "structural scope",
+      "deck bids",
+      "ledger and flashing",
+      "North Carolina"
+    ],
+    "takeaway": "Price new deck boards only after you know which parts of the structure can be kept. An unverified connection belongs in the risk column, not the base bid.",
+    "sources": [
+      {
+        "title": "North Carolina General Assembly: G.S. 160D-1110, building permits",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html"
+      },
+      {
+        "title": "Mecklenburg County Code Enforcement: Permitting",
+        "url": "https://code.mecknc.gov/permitting"
+      },
+      {
+        "title": "American Wood Council: Prescriptive Residential Wood Deck Construction Guide",
+        "url": "https://web-media.awc.org/wp-content/uploads/2022/02/17210514/AWC-DCA62015-DeckGuide-1804.pdf"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two deck bids can look similar until you ask what each contractor plans to leave in place. One may price new boards on the existing frame. Another may include work on the stairs, guards, and the connection to the house. If the difference only shows up after demolition, you are comparing the cost of two different jobs after you have already committed to one."
+      },
+      {
+        "type": "heading",
+        "text": "1. Separate the walking surface from what holds it up"
+      },
+      {
+        "type": "paragraph",
+        "text": "Deck boards are the surface. Joists, beams, posts, footings, and connections carry the loads. Guards, stairs, and their connections need their own review. Ask the contractor to list what they inspected, what they recommend retaining, and what was concealed or inaccessible. A recently stained surface tells you little about the condition of the structure below."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask for a written retain, replace, or verify decision for decking, joists, beams, posts, footings, guards, stairs, and the house connection.",
+          "For hidden conditions, identify the exact location and who will inspect it. Do not treat a blank line in a bid as proof that the existing work can stay.",
+          "If the deck moves, is visibly separating from the house, or has a loose guard, restrict access and arrange a qualified assessment rather than testing it yourself."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Treat the house connection as a separate scope item"
+      },
+      {
+        "type": "paragraph",
+        "text": "An attached deck can use a ledger, the board that connects the deck framing to the house. The bidder should identify whether there is a ledger, what it connects to, and how water is kept out at that joint. The American Wood Council guide shows typical ledger and flashing details and discusses attachment conditions outside its standard details. Use it to understand the questions to ask, not as approval for a particular existing deck."
+      },
+      {
+        "type": "paragraph",
+        "text": "If siding hides the ledger, ask the contractor to define any limited investigation before treating the connection as reusable. If the condition cannot be confirmed, ask what would trigger a separate repair, design review, or independently supported replacement option. A deck with posts at the house is not automatically independent of the house in every direction. Ask how the proposed structure will be supported and stabilized."
+      },
+      {
+        "type": "heading",
+        "text": "3. Compare bids with the same assumptions"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Base bid: name the parts confirmed for reuse and include demo, disposal, decking, stairs, guards, and restoration at the house where they are part of the scope.",
+          "Unknowns: list concealed framing or wall repairs separately. Ask for a defined investigation, a unit price with a measurement method, or a priced alternative. Write down who approves extra work and when.",
+          "Permits and inspections: name who contacts the local authority, handles submissions, pays fees, and schedules inspections. Ask what must stay visible before work is covered.",
+          "Closeout: request photos of the uncovered connection and completed work, written changes, and any required inspection approvals."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Do not assume a project is permit-exempt because the quote is small. North Carolina\u2019s statutory permit exclusion has exceptions, including work involving addition, repair, or replacement of load-bearing structures. Tell your local permitting office exactly what you plan to retain and replace. Confirm permit, plan, and inspection requirements before authorizing work."
+      },
+      {
+        "type": "callout",
+        "title": "A useful bid test",
+        "text": "If the quote says \u201creplace deck boards and repair framing as needed,\u201d ask for two prices: the work already defined, and the investigation or alternative that resolves the unknown framing. Keep them separate until the condition is confirmed."
+      }
+    ]
   }
 ]
