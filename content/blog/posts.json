@@ -2794,5 +2794,103 @@
         "text": "If the quote says \u201creplace deck boards and repair framing as needed,\u201d ask for two prices: the work already defined, and the investigation or alternative that resolves the unknown framing. Keep them separate until the condition is confirmed."
       }
     ]
+  },
+  {
+    "slug": "termite-report-to-rehab-budget-north-carolina",
+    "title": "What a termite report does (and doesn’t) tell you about your rehab budget",
+    "excerpt": "A pest treatment quote doesn’t tell you what it costs to repair damaged framing. Here’s how to turn a North Carolina termite report into a scope bidders can actually price.",
+    "category": "Rehab Planning",
+    "audience": "Investors · Owners",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-07T16:38:15.741Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "termite damage",
+      "wood-destroying insect report",
+      "due diligence",
+      "structural repair",
+      "North Carolina"
+    ],
+    "takeaway": "Price insect treatment and wood repair separately. If you can’t see where the damage ends, put the investigation and the decision to proceed in writing.",
+    "sources": [
+      {
+        "title": "NC Department of Agriculture & Consumer Services: Homeowner’s guide to the wood-destroying insect report",
+        "url": "https://www.ncagr.gov/divisions/structural-pest-control-and-pesticides/structural/consumer-information/homeowners-guide-wood-destroying-insect-report"
+      },
+      {
+        "title": "NC State Extension: Termites, biology and control",
+        "url": "https://content.ces.ncsu.edu/termites-biology-and-control"
+      },
+      {
+        "title": "North Carolina General Assembly: G.S. 160D-1110, building permits",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Say the house you’re buying has termite evidence near the back door. The pest company can quote treatment, but the rehab contractor can’t see the wood behind the threshold or tell how far any damage extends under the floor. Those quotes answer different questions. Don’t use the price of treatment as the entire termite line in your budget."
+      },
+      {
+        "type": "heading",
+        "text": "Read the report for what the inspector could see"
+      },
+      {
+        "type": "paragraph",
+        "text": "North Carolina’s official Wood-Destroying Insect Information Report (WDIR) records visible evidence found during the inspection. The state’s homeowner guide says it is neither a warranty against insects nor a structural damage report. Read the findings alongside any access limitations. A space the inspector couldn’t reach is not the same as a space they reached and found no visible evidence."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mark each reported location on a simple floor plan or photo. A note such as ‘rear door, left of threshold’ is easier to bid than ‘termite damage in kitchen.’",
+          "Ask the pest professional to explain what the evidence shows, what couldn’t be inspected, and whether they recommend treatment or another visit.",
+          "Ask for existing treatment paperwork. Have the provider confirm what the agreement covers, whether it transfers, and whether it covers retreatment, repair, or neither."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Get separate answers for treatment and repair"
+      },
+      {
+        "type": "paragraph",
+        "text": "Provide the same report and location photos to the pest professional and the rehab contractor. Ask the pest professional about treatment, any return visits, and whether planned demolition or drainage work affects the treatment plan. Ask the contractor which building materials may be damaged, which areas are still concealed, and who should evaluate any framing that carries a load. Where warranted, have a structural engineer assess the repair before a contractor prices it as a fixed scope."
+      },
+      {
+        "type": "paragraph",
+        "text": "If there’s a leak, poor drainage, or another moisture problem, include the work to address it as a separate line item. NC State Extension notes that moisture can help sustain termite activity in an area. Fixing a leak is not a substitute for a pest assessment, and treating insects is not a substitute for repairing damaged wood."
+      },
+      {
+        "type": "heading",
+        "text": "Make every bidder price the same boundaries"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Base bid: identify confirmed repair locations, what gets removed, what gets put back, and which finishes or adjacent work are included.",
+          "Investigation: specify which concealed areas a qualified contractor will open, who approves access, and who restores the openings. Get the owner’s permission before any destructive inspection on a property you don’t own.",
+          "Hidden work: ask for a written price or pricing method if the damage extends beyond the known area. Define what measurement it uses, what it includes, and what change requires approval before work continues.",
+          "Schedule: identify who coordinates the pest visit, any design or permit review, and the point at which framing can be covered."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "For example, one bid might replace the rear threshold and patch the visible floor. Another might include opening the adjacent wall and restoring trim, drywall, and flooring. Ask both bidders to separate the confirmed repair from the same limited investigation so you can see the real cost difference. If the opening shows damage in a framing member, pause that scope for a qualified assessment rather than expanding a finish allowance by guesswork."
+      },
+      {
+        "type": "heading",
+        "text": "Confirm the permit and the decision to proceed"
+      },
+      {
+        "type": "paragraph",
+        "text": "Don’t assume a repair is exempt just because it’s small or inexpensive. North Carolina’s building permit statute lists work affecting load-bearing structures among the exceptions to its lower-cost permit exemption. Give the local inspections department the actual written scope and confirm what approvals and inspections apply before starting or covering the repair."
+      },
+      {
+        "type": "callout",
+        "text": "Before you commit to the rehab budget, have three things in writing: what the pest professional recommends, what the contractor can price now, and what finding would make you stop and reassess. If there are signs of structural movement or unsafe flooring, keep people out of that area and arrange a qualified assessment rather than opening it yourself.",
+        "title": "Before you commit"
+      }
+    ]
   }
 ]
