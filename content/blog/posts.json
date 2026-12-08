@@ -2892,5 +2892,86 @@
         "title": "Before you commit"
       }
     ]
+  },
+  {
+    "slug": "heat-pump-water-heater-replacement-bid-north-carolina",
+    "title": "Will a heat pump water heater fit? What to put in a North Carolina rehab bid",
+    "excerpt": "Compare water heater quotes on the same footing. Check air space, electrical work, condensate drainage and hot-water delivery before committing to a heat pump model.",
+    "category": "Estimating",
+    "audience": "Investors · Owners",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "water heater",
+      "heat pump",
+      "contractor bids",
+      "rehab budget",
+      "North Carolina"
+    ],
+    "takeaway": "Compare the installed scope for a specific model and location, not the price of the tank alone.",
+    "sources": [
+      {
+        "title": "ENERGY STAR: Heat Pump Water Heater Design Considerations",
+        "url": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/design_considerations"
+      },
+      {
+        "title": "ENERGY STAR: Heat Pump Water Heater Installation Best Practices",
+        "url": "https://www.energystar.gov/partner-resources/residential_new/educational_resources/sup_program_guidance/heat_pump_water_heater_guide/installation_best_practices"
+      },
+      {
+        "title": "ENERGY STAR: Heat Pump Water Heaters Installation Guide",
+        "url": "https://www.energystar.gov/sites/default/files/2024-08/HPWH%20Installation%20Guide.pdf"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A water heater can fit through the closet door and still be the wrong fit for the closet. A heat pump model needs access to surrounding air, a route for the water it condenses, and an electrical supply that matches the specific unit. If one bid prices the tank and another includes making the house ready for it, the totals aren't comparable."
+      },
+      {
+        "type": "heading",
+        "text": "Make the contractor price the location, not just the tank"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask each bidder to name the proposed model and show where it will go. Have them compare that spot with the manufacturer's installation instructions for available air, operating temperatures and service clearances. If they plan to rely on air from an adjoining room, ask which grille, door or duct changes are included and who patches and paints afterward. Also ask about fan and compressor noise if the location is next to a bedroom, and whether the cooler exhaust air would be noticeable there."
+      },
+      {
+        "type": "heading",
+        "text": "Separate the electrical and drain work"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Electrical: Have the bidder identify the existing supply and the proposed model's requirements. Some units are designed for 120 volts and others for 240 volts; neither the presence of an outlet nor the old heater's rating proves the new model will work on that circuit. Get any electrical changes itemized.",
+          "Condensate: Ask where it will discharge and whether that route relies on gravity or a pump. If a pump is needed, have the bid show who supplies it, provides power, and tests the discharge.",
+          "Old equipment and finishes: Specify removal and disposal, pipe or utility changes, and who restores any doors, walls or floor finishes disturbed by the installation. Ask the contractor to confirm applicable local permits and inspections."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Compare hot-water delivery, not just gallons"
+      },
+      {
+        "type": "paragraph",
+        "text": "Give both bidders the same description of peak use, such as back-to-back showers in a three-bedroom rental. Ask for the proposed model's first-hour rating and how the intended operating mode affects recovery. This is especially useful when comparing a plug-in option with a hybrid model or replacing gas equipment. A bigger tank is not automatically the right answer, and a similar tank size does not guarantee similar delivery."
+      },
+      {
+        "type": "heading",
+        "text": "An example: the hall closet versus the garage"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose the closet is close to the existing plumbing but has no obvious condensate route. The garage has a plausible drain route, but moving the heater there may add pipe runs, electrical work or finish repairs. Ask bidders to price both layouts as complete alternatives and list what could change each number. The better quote is the one that makes the tradeoffs visible before work starts."
+      },
+      {
+        "type": "callout",
+        "title": "Before you accept the bid",
+        "text": "Get a named model, a marked location, an itemized scope for air, power and condensate, and a named person responsible for startup. At turnover, ask for the operating mode, the owner's manual, and instructions for filter and condensate maintenance."
+      }
+    ],
+    "publishedAt": "2026-12-08T16:42:43Z"
   }
 ]
