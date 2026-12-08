@@ -120,7 +120,7 @@ export default function RootLayout({
           src="https://widgets.leadconnectorhq.com/loader.js"
           strategy="afterInteractive"
           data-resources-url="https://widgets.leadconnectorhq.com/chat-widget/loader.js"
-          data-widget-id="69f10ea01913342fc0114339"
+          data-widget-id="6b17aece28c7a8420709926d"
           data-source="WEB_USER"
         />
         <Script id="ghl-chat-widget-color" strategy="afterInteractive">
