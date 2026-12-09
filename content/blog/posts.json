@@ -2973,5 +2973,94 @@
       }
     ],
     "publishedAt": "2026-12-08T16:42:43Z"
+  },
+  {
+    "slug": "drywall-patch-paint-limits-rehab-bid-north-carolina",
+    "title": "Patch the drywall, paint the whole wall? How to compare North Carolina rehab bids",
+    "excerpt": "A small drywall patch can come with a much larger paint scope. Mark both areas, agree on the finish, and compare touch-up with full-wall repainting.",
+    "category": "Estimating",
+    "audience": "Investors · Owners",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-3.jpg",
+    "status": "published",
+    "tags": [
+      "drywall repair",
+      "painting",
+      "contractor bids",
+      "rehab scope",
+      "North Carolina"
+    ],
+    "takeaway": "Measure the drywall repair and the paint coverage separately, and tell every bidder exactly where the finish stops.",
+    "sources": [
+      {
+        "title": "Gypsum Association: GA-214-2026 Levels of Finish for Gypsum Panel Products",
+        "url": "https://pabcogypsum.com/cms/resources/media/2026/11/GA214_2026_Levels_of_Finish_for_Gypsum_Panel_Products.pdf"
+      },
+      {
+        "title": "Sherwin-Williams: What causes paint flashing",
+        "url": "https://www.sherwin-williams.com/en-us/project-center/maintenance-repair/paint-flashing"
+      },
+      {
+        "title": "Sherwin-Williams: Tips for touch-ups",
+        "url": "https://www.sherwin-williams.com/homeowners/how-to/painting/interior-painting-how-tos/caring-for-your-painted-walls/sw-article-tips-for-touch-ups"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A drywall patch can be six square feet while the wall you need to paint is nearly a hundred. That difference is easy to miss when a rehab bid says only ‘patch and paint.’ One crew may be pricing a touch-up and another may be pricing an entire wall. Get both quantities and the stopping points on paper before comparing the bids."
+      },
+      {
+        "type": "heading",
+        "text": "Draw two boundaries on the same photo"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Drywall repair: Mark the openings, damaged board and ceiling areas to be repaired. Identify the existing finish or texture the drywall crew is matching. Confirm what is included if the actual damage extends beyond the marked area, and who approves more work.",
+          "Paint coverage: Separately mark every wall face, ceiling section and piece of trim to be painted. Say whether each is a spot touch-up, one whole surface, or part of a larger continuous area. Name the stopping point, such as an inside corner, doorway, ceiling break or trim joint.",
+          "Handoff: Name who protects floors and furniture, who leaves the repaired surfaces ready for paint, and who provides the primer and finish coats. A bid to hang and finish board does not, by itself, tell you whether the same crew will prime or paint it."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Price the finish you will actually see"
+      },
+      {
+        "type": "paragraph",
+        "text": "The Gypsum Association’s 2026 finish guide explains that side lighting, sheen and texture affect how visible a patch looks. Sherwin-Williams also identifies differences in surface porosity and film thickness as causes of paint flashing, where a spot looks duller or shinier than the rest of the wall. A color match alone doesn’t settle those issues. If the room has a strong cross-light from a picture window or a ceiling with a continuous texture, point that out at the walkthrough."
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for a base bid that defines the finish on each surface, plus a separate alternate if a spot touch-up is the starting assumption. For example, price repainting the full affected wall as the alternate, without automatically adding all four walls. If visibility matters, ask for a small sample to review in the room’s normal daylight and with its lights on before the crew finishes the larger area."
+      },
+      {
+        "type": "heading",
+        "text": "An example: one fireplace-room wall"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose the wall is 12 feet wide and 8 feet high with no openings, and the board patch is 2 by 3 feet. That is 6 square feet of board before any additional damage is found, versus 96 square feet of paint surface if the bid includes repainting the whole face. If the ceiling also needs patching, measure and price it as its own surface. Don’t use the room’s floor area as a substitute for either quantity. These dimensions are an example, not measurements or a price for a real job."
+      },
+      {
+        "type": "heading",
+        "text": "Close out the repair without guessing"
+      },
+      {
+        "type": "list",
+        "items": [
+          "If a leak or other unresolved condition caused the damage, have the responsible trade confirm it is addressed before closing the wall. Keep insulation, drywall and finish work as distinct scopes even when one contractor handles all three.",
+          "Write down the agreed paint product, color and sheen, how many finish coats are included, and where each coat stops. If the original paint is unknown, agree on a sample or a full-face repaint option rather than promising an invisible touch-up.",
+          "Walk the marked surfaces with the contractor after the finish has dried, in the lighting agreed at the walkthrough. Check the areas and edges you paid for and record the finish information for future maintenance."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Copy this into the bid request",
+        "text": "For each affected wall and ceiling, list the drywall repair area and the separate paint area. Identify patch texture, primer, finish coats, trim and stopping points. Price a full-face repaint separately wherever the base bid assumes a spot touch-up."
+      }
+    ],
+    "publishedAt": "2026-12-09T16:21:57.685Z"
   }
 ]
