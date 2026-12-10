@@ -3062,5 +3062,104 @@
       }
     ],
     "publishedAt": "2026-12-09T16:21:57.685Z"
+  },
+  {
+    "slug": "gravity-sewer-townhome-site-planning-north-carolina",
+    "title": "Will the sewer reach? A site-planning checklist for North Carolina townhomes",
+    "excerpt": "A sewer main at the street doesn’t tell you whether the back unit can drain to it. Check elevations, service routes, and who pays before locking in the lot layout.",
+    "category": "Site Planning",
+    "audience": "Investors · Developers",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "townhomes",
+      "infill development",
+      "gravity sewer",
+      "site feasibility",
+      "North Carolina"
+    ],
+    "takeaway": "Compare layouts on sewer connection feasibility and total installed cost, not just unit count.",
+    "sources": [
+      {
+        "title": "Charlotte Water: New Services Site Plan Review Checklist",
+        "url": "https://www.charlottenc.gov/files/sharedassets/cltwater/v/3/documents/developmentprojects/connections/new-service-site-plan-review-checklist.pdf"
+      },
+      {
+        "title": "Charlotte Water: Gravity Sanitary Sewer Design",
+        "url": "https://www.charlottenc.gov/files/sharedassets/cltwater/v/1/documents/developmentprojects/new-design-manual/11-gravity-sanitary-sewers/chapter-11a_gravity-sewer-design_01.2025.pdf"
+      },
+      {
+        "title": "City of Albemarle: Subdivision improvements within city limits (§ 91.12)",
+        "url": "https://codelibrary.amlegal.com/codes/albemarle/latest/albemarle_nc/0-0-0-20821"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "You can fit four townhomes and the parking on a sketch, then find out the farthest unit has no workable gravity route to the public sewer. Moving the row back can make the driveway easier to lay out while making the sewer run longer. The sketch still fits. The construction budget may not."
+      },
+      {
+        "type": "paragraph",
+        "text": "The useful early question is not just whether a sewer main is in the street. It is whether the utility will allow a connection at a specific point and whether each proposed unit can get to that point at workable elevations, within the land and rights you actually control."
+      },
+      {
+        "type": "heading",
+        "text": "Get two drawings before you lock in the layout"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start with a plan view showing the units, proposed lot lines, driveway, existing utilities, and candidate sewer routes. Then ask your civil engineer for a preliminary profile: a side view that shows existing and proposed grades along each route, where the building sewer would start, and where it would connect. A boundary survey or utility map is a starting point, not a verified connection elevation."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask the utility to identify the acceptable connection point and whether any service or capacity review is needed. Have the project team confirm the relevant elevations using records and field verification as appropriate.",
+          "Show the proposed building elevations and sewer outlet elevations, not just the finished floor elevations. The engineer needs the elevation of the bottom inside the pipe, called the invert, at the relevant points.",
+          "Check the farthest or lowest unit first. Ask the engineer to flag the governing constraints: slope, cover, crossings, grading, and access for installation and maintenance.",
+          "If the site keeps an existing house, locate its service. Show whether it stays, must be rerouted, or would end up crossing a proposed lot line."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Find out what crosses a lot line"
+      },
+      {
+        "type": "paragraph",
+        "text": "A pipe that serves one unit from its own lot and a pipe proposed to serve several separately owned lots are different review questions. Before you draw final lot lines, ask whether separate connections are required or a shared route is allowed, who would own it, and what recorded access would let them maintain it. A strip labeled “utility easement” on an early sketch is not proof of permission to make the connection."
+      },
+      {
+        "type": "paragraph",
+        "text": "Charlotte Water’s site-plan checklist illustrates what a utility may ask to see: existing utility conflicts, service locations and elevations, and whether a private sewer lateral serves more than one structure. Albemarle’s subdivision ordinance is a different local example: when § 91.12 applies, it calls for utilities designed by a registered professional engineer to city standards and approved by the City Engineer, with required improvements at the developer’s expense. Ask the authority serving your site which rules apply. Don’t carry one city’s requirements into another."
+      },
+      {
+        "type": "heading",
+        "text": "Budget the work between the building and the main"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Utility charges: connection or tap fees and other applicable charges. Ask for a current written estimate tied to the proposed service.",
+          "Private construction: laterals, excavation, backfill, utility crossings, and any pavement or driveway restoration. Have the bidder state what is included.",
+          "Work beyond the parcel: road opening, traffic control, easements, or a main extension if needed. Confirm who approves, installs, and pays for each item.",
+          "Design and timing: surveying, engineering, utility review, inspections, and any required security for incomplete subdivision improvements. Track these separately from the construction quote."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Make the fourth unit earn its place"
+      },
+      {
+        "type": "paragraph",
+        "text": "Run the same utility check on the higher-unit layout and a simpler fallback. For example, four units pushed to the rear could leave more room for parking, but three units located closer to the street might keep every connection within a workable gravity route. Don’t assume either option wins. Compare the incremental value of the added unit against the added site costs, financing carry, and any maintenance obligations. If gravity is uncertain, price a revised layout before treating a pumped option as available; ask the engineer and utility what alternatives they will accept."
+      },
+      {
+        "type": "callout",
+        "title": "The document to ask for",
+        "text": "Before using the higher unit count in your acquisition budget, get a utility overlay and preliminary sewer profile showing the proposed connection, the limiting unit, and any unresolved rights, approvals, or costs. If those items are unknown, keep the higher count as an upside case, not the base case."
+      }
+    ],
+    "publishedAt": "2026-12-10T16:13:12.777Z"
   }
 ]
