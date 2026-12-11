@@ -3161,5 +3161,104 @@
       }
     ],
     "publishedAt": "2026-12-10T16:13:12.777Z"
+  },
+  {
+    "slug": "move-kitchen-sink-concrete-slab-rehab-bid-north-carolina",
+    "title": "Moving a kitchen sink on a concrete slab? What to put in the rehab bid",
+    "excerpt": "Compare keeping the sink, moving it along a wall, and putting it in an island. Price the drain route, slab work, inspections, and floor restoration before ordering cabinets.",
+    "category": "Estimating",
+    "audience": "Investors \u00b7 Owners",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-11T16:37:30Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/airbnb-kitchen.jpg",
+    "status": "published",
+    "tags": [
+      "kitchen remodel",
+      "slab foundation",
+      "plumbing",
+      "rehab bids",
+      "North Carolina"
+    ],
+    "takeaway": "Bid the drain route and the finished floor together. If the route or slab is still unknown, carry a separate allowance or keep the existing sink location as a priced fallback.",
+    "sources": [
+      {
+        "title": "North Carolina General Assembly: G.S. 160D-1110, Permits",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-1110.html"
+      },
+      {
+        "title": "Mecklenburg County Code Enforcement: Permitting",
+        "url": "https://code.mecknc.gov/permitting"
+      },
+      {
+        "title": "Post-Tensioning Institute: Guide for openings and penetrations in existing post-tensioned slabs",
+        "url": "https://www.post-tensioning.org/education/publications/resourcelibrary.aspx?id=1575&m=details"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A kitchen drawing can show a sink on an island without showing how wastewater gets out. On a slab foundation, that missing line can change the cost of the plumbing, cabinets and finished floor. Before comparing quotes, ask each bidder to price the same fixture location, the same route assumptions and the same floor restoration."
+      },
+      {
+        "type": "heading",
+        "text": "Compare three layouts before you order cabinets"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Keep the sink in its current position. Price the cabinet and fixture replacement separately from any needed plumbing repairs. This gives you a baseline.",
+          "Move the sink along the same wall. Ask the plumber to assess whether the connection can be made without opening the slab while still meeting drainage and venting requirements. Let the confirmed route determine the cabinet layout.",
+          "Move the sink into an island. Ask the plumber to show the proposed connection, vent route and dishwasher location. If the route is unknown, price the investigation separately from the installation."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "On a flip, the useful number is the extra cost of the island sink versus the least expensive layout that serves the buyer. If the existing layout works, keep it on the bid sheet as a fallback until the alternative is priced."
+      },
+      {
+        "type": "heading",
+        "text": "Confirm the route and what is in the slab"
+      },
+      {
+        "type": "paragraph",
+        "text": "Give the plumber a dimensioned sketch with the existing and proposed sink centers, adjacent fixtures and a marked cabinet plan. Ask what they can verify about the existing drain, tie-in location and elevation, and what needs more investigation. A camera inspection can be useful where access allows, but video alone does not establish what is embedded in the concrete or approve a cut."
+      },
+      {
+        "type": "paragraph",
+        "text": "Before anyone cuts or cores concrete, establish who will identify the foundation system and hidden services and who will approve the work. If records suggest post-tensioning, or the slab construction is uncertain, get a qualified structural professional involved before proceeding. The Post-Tensioning Institute publishes guidance specifically for openings in slabs with unbonded tendons. A plumbing quote is not structural approval."
+      },
+      {
+        "type": "heading",
+        "text": "Make bidders price the same handoffs"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Plumbing: list the new fixture locations, drain and vent tie-in assumptions, water supply, disposal or dishwasher connections if included, and testing.",
+          "Concrete and access: identify who arranges locating or scanning, who handles approved access and debris, and who restores the slab and affected floor layers.",
+          "Finish work: mark the floor patch limits, transitions and any areas that need continuous replacement if the existing finish cannot be matched. Name who resets the cabinets and baseboards.",
+          "Permits and inspection: assign who confirms requirements, pulls permits, schedules inspections and records acceptance before covered work disappears.",
+          "Unknowns: state what's included, what is excluded, and what finding would change the price. Agree on written approval before extra work starts."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "North Carolina\u2019s permit statute addresses plumbing installation, extensions and general repairs, and specifically includes additions or changes to plumbing design among exceptions to its small-project exemption. Before scheduling, ask the local inspections department which permits and inspections apply to the actual scope. In Mecklenburg County, Code Enforcement is the local starting point."
+      },
+      {
+        "type": "heading",
+        "text": "Ask for two totals and a decision date"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask for a base price that keeps the existing sink and an alternate for the new location. If one bidder includes patching the finished floor and another stops at the concrete, align those scopes before comparing. Put the inspection hold, cabinet order date and fallback-layout decision on the same schedule. At handoff, keep the permit and inspection records and photos of the route before it was covered."
+      },
+      {
+        "type": "callout",
+        "title": "Owner decision",
+        "text": "approve the new sink location only after the route, slab review, restoration limits and inspection responsibilities are clear. Until then, keep the relocation as a separate budget item rather than a fixed-price assumption."
+      }
+    ]
   }
 ]
