@@ -195,6 +195,7 @@ export default function HomeContent({ reviews, ratingBadge }: { reviews: ReactNo
       <SplashCurtain />
       <SiteNav />
       <div className="min-h-screen overflow-x-hidden" style={{ background: 'var(--paper)', color: 'var(--ink-mid)' }}>
+      <main id="main-content" tabIndex={-1}>
 
       {/* HERO — deep navy shell with ambient-drifting orange spotlight
          that biases toward the cursor when the user moves */}
@@ -415,6 +416,7 @@ export default function HomeContent({ reviews, ratingBadge }: { reviews: ReactNo
         </div>
       </section>
 
+      </main>
       <SiteFooter />
       </div>
     </>
