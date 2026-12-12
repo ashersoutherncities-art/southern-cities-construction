@@ -9,6 +9,7 @@ import ClientReveal from "@/components/ClientReveal";
 import PixelRouteTracker from "@/components/PixelRouteTracker";
 import LocalBusinessJsonLd from "@/components/seo/LocalBusinessJsonLd";
 import { SITE_CONFIG } from "@/lib/site-config";
+import SkipToContent from "@/components/SkipToContent";
 
 /**
  * Root layout metadata.
@@ -78,6 +79,7 @@ export default function RootLayout({
         <Suspense fallback={null}>
           <PostHogProvider />
         </Suspense>
+        <SkipToContent />
         {children}
         <CartToast />
         <ConsentBanner />
