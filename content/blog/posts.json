@@ -3260,5 +3260,110 @@
         "text": "approve the new sink location only after the route, slab review, restoration limits and inspection responsibilities are clear. Until then, keep the relocation as a separate budget item rather than a fixed-price assumption."
       }
     ]
+  },
+  {
+    "slug": "driveway-access-curb-cut-north-carolina-infill",
+    "title": "Can you put the driveway there? A North Carolina infill checklist",
+    "excerpt": "Before you price concrete or lock in parking, confirm who controls the street and what it takes to connect the driveway, cross the sidewalk or ditch, and restore the frontage.",
+    "category": "Site Planning",
+    "audience": "Investors · Developers · Owners",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-12T16:48:44.838Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "driveway access",
+      "curb cuts",
+      "infill development",
+      "site planning",
+      "North Carolina"
+    ],
+    "takeaway": "Confirm an acceptable driveway location and price the work on both sides of the property line before committing to the layout.",
+    "sources": [
+      {
+        "title": "City of Charlotte: Driveway Permits",
+        "url": "https://www.charlottenc.gov/Growth-and-Development/Getting-Started-on-Your-Project/Commercial-Plan-Review/Driveway-Permits"
+      },
+      {
+        "title": "City of Charlotte: Right-of-Way Use Permits",
+        "url": "https://www.charlottenc.gov/Services/Permits/Right-of-Way"
+      },
+      {
+        "title": "NCDOT: Road Maintenance and Drainage FAQs",
+        "url": "https://www.ncdot.gov/contact/Pages/road-maintenance-questions.aspx"
+      },
+      {
+        "title": "NCDOT: Policy on Street and Driveway Access",
+        "url": "https://connect.ncdot.gov/resources/safety/Teppl/TEPPL%20All%20Documents%20Library/Policy%20on%20Access%20Manual.pdf"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A narrow infill lot can have room for parking behind the house and still have no workable driveway where you drew it. A sidewalk, roadside ditch, utility pole or limited view around a bend can shift the entrance. That shift can change the parking layout, grading and how much land is left for the building."
+      },
+      {
+        "type": "heading",
+        "text": "1. Find out who reviews the street connection"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start with the address, parcel number and proposed use. Find out whether the road is maintained by the city, the North Carolina Department of Transportation (NCDOT) or a private party. NCDOT publishes road lookup tools, but a road omitted from the state map may be municipal or private. Charlotte directs questions about new residential connections and changes to existing driveway aprons to its development staff. Ask which agencies review your specific location, especially on state-maintained roads within city limits."
+      },
+      {
+        "type": "paragraph",
+        "text": "If there is already a driveway, show the reviewer what you plan to keep, widen or move. If you are adding units, state how many the entrance will serve. Ask whether the existing connection can be reused for that proposal and what record or approval confirms it. On a private street, have your closing attorney confirm the access rights for the proposed use separately from any construction review."
+      },
+      {
+        "type": "heading",
+        "text": "2. Put the frontage and parking on the same sketch"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mark the property lines and the known public right-of-way with the surveyor. Show the existing curb, sidewalk, ditch, culverts, utilities and trees. Photograph the frontage looking both ways from a safe location.",
+          "Show the driveway opening, the route to parking and the space drivers have to turn. Have the design team check the vehicle path and the grade from the street to the parking area.",
+          "Flag a sidewalk crossing, roadside drainage, uphill or downhill approaches, and limited visibility. Ask the road reviewer what it needs to check for sight distance, drainage and the proposed connection geometry."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "On a ditch frontage, ask who specifies the culvert, who supplies it, who installs it and who restores the ditch. NCDOT provides a channel for culvert requests. Starting that request does not approve the driveway location or settle who pays."
+      },
+      {
+        "type": "heading",
+        "text": "3. Compare bids across the same scope line"
+      },
+      {
+        "type": "paragraph",
+        "text": "Give bidders the same dated sketch and ask them to split private-site work from street connection work. For each line item, have them mark it included, excluded or carried as an allowance. That keeps the lowest-looking concrete quote from winning simply because it stops at the lot line."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Private site: clearing, excavation and haul-off, base and paving, finish grades, and restoration along the driveway and parking area.",
+          "Frontage: apron, curb or gutter work, sidewalk crossing, ditch or culvert work and pavement or landscape restoration, as applicable.",
+          "Coordination: who handles applications, fees, inspection scheduling, any utility conflicts and any required traffic or pedestrian controls. Ask which items need approved details before a firm price."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Example: rear parking on a corner lot",
+        "text": "Sketch one entrance on each frontage instead of settling for the shortest driveway on paper. If one option crosses a sidewalk and the other crosses a ditch, get both reviewed and compare the approved work, usable parking and building footprint together. Either option may need changes, or neither may work as drawn."
+      },
+      {
+        "type": "heading",
+        "text": "What to verify before the due diligence deadline"
+      },
+      {
+        "type": "paragraph",
+        "text": "Get the likely connection location and approval path in writing when available. Record what is still provisional, who owns each scope item and whether the site plan works if the entrance moves. Charlotte lists driveway construction in its right-of-way permit guidance and flags a separate street cut permit when pavement or sidewalk is removed. Confirm what applies to your work rather than assuming the driveway approval covers temporary street or sidewalk impacts."
+      },
+      {
+        "type": "paragraph",
+        "text": "Treat this as a preconstruction screen, not an approved design. If the parking count or building layout depends on one unconfirmed entrance, carry a viable alternate or leave that dependency unresolved in your underwriting rather than pricing it as settled."
+      }
+    ]
   }
 ]
