@@ -3460,5 +3460,90 @@
         "text": "Before the job starts, name who loads each pile, who pays the facility and what counts as done. If disposal is billed by weight, specify that the hauler provides the scale ticket. At handoff, check that the rooms, driveway and staging area are clear enough for the next crew."
       }
     ]
+  },
+  {
+    "slug": "north-carolina-2027-state-building-permit-fees-budget",
+    "title": "North Carolina’s 2027 permit surcharge: What to put in a construction budget",
+    "excerpt": "The new state fee starts January 1 and sits on top of local permit costs. Count the permits, not the projects, before you price a new build or rehab.",
+    "category": "Permitting",
+    "audience": "Investors · Owners · Contractors",
+    "readTime": "4 min read",
+    "publishedAt": "2026-12-14T16:42:19.971Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "building permits",
+      "permit fees",
+      "construction budgeting",
+      "North Carolina"
+    ],
+    "takeaway": "List each expected permit, check its classification, and budget the state surcharge separately from local fees and contractor administration.",
+    "sources": [
+      {
+        "title": "NC General Assembly: G.S. 95-281, State Building Code regulatory fee",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_95/GS_95-281.html"
+      },
+      {
+        "title": "NC General Assembly: Session Law 2026-41, §13.3 (effective date in subsection c)",
+        "url": "https://www.ncleg.gov/EnactedLegislation/SessionLaws/HTML/2025-2026/SL2026-41.html"
+      },
+      {
+        "title": "Buncombe County Permits & Inspections: Fee examples and trade permits",
+        "url": "https://www.buncombenc.gov/m/newsflash/home/detail/1515"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "If you are pricing a North Carolina project now and expect permits in January, ask for a breakdown before you carry one number called “permits.” Starting January 1, 2027, North Carolina adds a State Building Code regulatory fee to covered permits. The local office collects it in addition to its own fees. The state charge is small on many jobs; the bigger budgeting mistake is comparing two bids that include different permits and services."
+      },
+      {
+        "type": "heading",
+        "text": "1. Price the permit category, not the property label"
+      },
+      {
+        "type": "list",
+        "items": [
+          "$25 for a building permit for construction under the North Carolina Residential Code. Buncombe County lists new residential structures and additions as examples.",
+          "$100 for a building permit for construction under the North Carolina Building Code. Buncombe County lists a new commercial structure as an example.",
+          "$10 for other covered building permits. Buncombe County’s notice lists alterations and repairs in this category and says separate trade permits carry $10 each."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A rental is not automatically a commercial permit, and an addition is not necessarily priced like an interior alteration. Use the permit office’s classification for the actual work. The fee schedule does not tell you whether any given project requires a permit."
+      },
+      {
+        "type": "heading",
+        "text": "2. Count permit records, not applications or trades"
+      },
+      {
+        "type": "paragraph",
+        "text": "Illustration: a new single-family house with one residential building permit and separate electrical, plumbing and mechanical permits has $55 in state fees: $25 + $10 + $10 + $10. If a rehab actually receives an alteration permit and two separate trade permits in the $10 category, the state portion in that scenario is $30. Neither number includes a local permit fee or tells you how many permits your project needs."
+      },
+      {
+        "type": "paragraph",
+        "text": "The same project can appear under one application or tracking number and still have multiple permits. Ask which records the office expects to issue and what fee applies to each. For an application already underway at year-end, ask how that office treats the actual application and issuance dates. Do not assume a December upload locks in the fee."
+      },
+      {
+        "type": "heading",
+        "text": "3. Make the bid comparison usable"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Local fees: record the permitting jurisdiction, local permit and review fees that apply, and any allowance based on a dated estimate.",
+          "State fees: list each expected permit, proposed classification and individual state charge. Note which entries are still estimates.",
+          "Contractor administration: say who prepares the application, obtains trade permits, pays the office, schedules inspections and sends the owner the receipts. Show any service charge separately.",
+          "Exclusions: identify what is not included, such as design revisions, utility connection charges or repeat inspections. If the scope changes, update the list before approving extra work."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Get the fee breakdown before setting the budget",
+        "text": "For your exact address and scope, ask the relevant permit office for its current schedule, the permits expected, and the local and state amounts on each. Then make bidders use the same assumptions. A single surcharge line is not a complete permit allowance."
+      }
+    ]
   }
 ]
