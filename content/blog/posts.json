@@ -3545,5 +3545,98 @@
         "text": "For your exact address and scope, ask the relevant permit office for its current schedule, the permits expected, and the local and state amounts on each. Then make bidders use the same assumptions. A single surcharge line is not a complete permit allowance."
       }
     ]
+  },
+  {
+    "slug": "utility-trench-bid-private-lines-north-carolina",
+    "title": "What does the trench bid actually cover? A North Carolina utility checklist",
+    "excerpt": "Compare the same trench route, locate work and surface repairs before you choose a bid. A locate ticket won’t flag every private line.",
+    "category": "Estimating",
+    "audience": "Investors · Owners · Contractors",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "utility trench",
+      "private utility lines",
+      "excavation",
+      "rehab estimating",
+      "North Carolina"
+    ],
+    "takeaway": "Draw the route, name who locates private lines, and price crossings, delays and restoration before the crew mobilizes.",
+    "sources": [
+      {
+        "title": "North Carolina General Assembly: Underground Utility Safety and Damage Prevention Act",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/ByArticle/Chapter_87/Article_8A.html"
+      },
+      {
+        "title": "North Carolina 811: Private lines and nonmember utilities",
+        "url": "https://www.nc811.org/education/private-lines.html"
+      },
+      {
+        "title": "North Carolina 811: Locate requests and Positive Response",
+        "url": "https://www.nc811.org/education/the-811-process.html"
+      },
+      {
+        "title": "City of Charlotte: Utility right-of-way permits and coordination",
+        "url": "https://www.charlottenc.gov/Services/Permits/Right-of-Way/UtilityROWFAQs"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Two trench bids can show the same footage and cover very different work. One assumes a straight run through grass and stops at backfill. The other carries a driveway crossing, a private locate and replacement of the concrete. If the route and the finish are missing from the quote, the lower number may just leave more work for you to buy later."
+      },
+      {
+        "type": "heading",
+        "text": "Give every bidder the same route"
+      },
+      {
+        "type": "paragraph",
+        "text": "Mark the start, the connection point and the proposed route on a sketch or survey. Separate the run into stretches through lawn, pavement and other hard surfaces. Mark visible meters, cleanouts, equipment and surfaces that must stay open. If the utility provider still needs to confirm the connection point or ownership limit, flag that on the sketch rather than letting a bidder guess."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Note any recorded easements and public right-of-way that the route may cross. Use the survey and relevant records for boundaries; utility paint does not establish permission to cross them.",
+          "Mark existing pavement, planting and drainage features that need to be protected or restored. Tell bidders whether tenants, deliveries or adjoining properties need continued access.",
+          "Ask whether the bid covers the trench only or also the pipe or conduit, connection, inspection coordination, backfill and final surface repair. Put those scope boundaries in writing."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Keep the 811 ticket and private locates separate"
+      },
+      {
+        "type": "paragraph",
+        "text": "For ordinary, non-subaqueous excavation, North Carolina law generally requires notice at least three full working days before the proposed start. The excavator must check the Positive Response system before work begins and follow the applicable procedures if responses or markings are incomplete. Build the notice and verification into the schedule rather than treating the notice period as a guaranteed start date."
+      },
+      {
+        "type": "paragraph",
+        "text": "North Carolina 811 notifies member utilities. It does not mark privately owned lines, and its guidance says to contact nonmember facility owners directly. On an older property, ask about power to a detached garage, irrigation or other private lines before setting the route. Give the private locator the work limits and agree who orders and pays for that visit. A prior owner’s sketch is useful background, not permission to dig."
+      },
+      {
+        "type": "heading",
+        "text": "Separate a crossing from a whole new route"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose the sketch shows a run through lawn that crosses a concrete driveway. Have bidders show the lawn work, the crossing and the driveway restoration separately. If a private line conflicts with the crossing, compare a revised route that keeps the drive usable against the original crossing with the additional coordination and restoration priced. Don't compare a fully restored driveway in one bid with a temporary patch in another."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Base price: identify the route, quantities, surfaces and finish included. State who carries disposal, imported backfill and, if needed, compaction testing.",
+          "Alternates or unit prices: define measurable triggers for additional footage, rock, unsuitable material or a wider restoration area. Agree who verifies quantities and approves a change before it is billed.",
+          "Schedule: assign responsibility for locates, utility coordination, required inspections and restoration. If the route crosses a public sidewalk or travel lane, confirm the controlling agency and price closure or traffic-control work separately. Charlotte’s official guidance, for example, treats certain closures as separate right-of-way approvals."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Ask before awarding",
+        "text": " If a private line is found in the proposed route, what work stops, who decides on the new route, and which price covers the change? Resolve that in the bid instead of at the edge of an open trench."
+      }
+    ],
+    "publishedAt": "2026-12-15T16:56:36.776Z"
   }
 ]
