@@ -3638,5 +3638,99 @@
       }
     ],
     "publishedAt": "2026-12-15T16:56:36.776Z"
+  },
+  {
+    "slug": "roof-runoff-gutter-grading-bid-north-carolina",
+    "title": "Where will the roof water go? A gutter and grading bid checklist",
+    "excerpt": "Compare gutter and grading bids by tracing the water from each roof section to its final discharge point. Then price the handoff between trades.",
+    "category": "Estimating",
+    "audience": "Investors · Owners · Contractors",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "roof runoff",
+      "gutters",
+      "grading",
+      "drainage",
+      "North Carolina"
+    ],
+    "takeaway": "Make every bidder draw where the water goes, show who owns each connection, and price the finished outlet and surface restoration.",
+    "sources": [
+      {
+        "title": "Building America Solution Center: Gutters and downspouts",
+        "url": "https://basc.pnnl.gov/resource-guides/gutters-and-downspouts"
+      },
+      {
+        "title": "Building America Solution Center: Final grade slopes away from foundation",
+        "url": "https://basc.pnnl.gov/resource-guides/final-grade-slopes-away-foundation"
+      },
+      {
+        "title": "Building America Solution Center: Swales, drains, and site grading",
+        "url": "https://basc.pnnl.gov/resource-guides/swales-drains-and-site-grading-stormwater-control"
+      },
+      {
+        "title": "City of Charlotte: Stormwater regulations",
+        "url": "https://www.charlottenc.gov/Services/Stormwater/Stormwater-Regulations"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A gutter quote can end at the bottom elbow. A grading quote can end at the edge of the disturbed soil. If neither bidder owns the route between those points and a usable outlet, both can finish their work while the same corner of the house still ponds. Set that route before comparing prices, especially when a new addition sends roof water into an older yard."
+      },
+      {
+        "type": "heading",
+        "text": "Trace the water on one sketch"
+      },
+      {
+        "type": "paragraph",
+        "text": "Take photos from ground level and mark the existing and proposed downspouts on a sketch. Show which roof areas feed them, where water lands now, and which way the ground carries it. Look for a low spot against the house, a walkway blocking the route, or a roof valley that concentrates water at one corner. If you can safely observe the property after rain, mark what actually ponds or erodes. Treat those observations as clues rather than a diagnosis of basement or crawlspace moisture."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Mark fixed elevations and constraints: door thresholds, crawlspace vents, patios, walks, driveway edges and neighboring grade. If there is no obvious fall to the proposed outlet, have the elevations checked before pricing a gravity run.",
+          "Show property lines, visible utilities and any drainage easements using available records. Label the exact discharge point and confirm it is allowed. Do not assume an existing yard drain, curb opening or storm inlet is available for a new connection.",
+          "Separate roof runoff from water arriving from an uphill yard or street. The Building America guides discuss gutters and downspouts as one part of the system; final grade, swales and site drains may need their own scope."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Compare bids at the handoff"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Roof and gutter: identify the gutter runs, downspout locations, and where the gutter installer’s work stops. Ask who repairs any damaged fascia discovered during removal and who handles a roof-to-wall flashing detail that feeds the gutter.",
+          "Grading: mark the limits of regrading, the proposed direction of flow and the surfaces to protect. State who carries import or removal of soil, erosion protection and final seeding, sod or other restoration.",
+          "Drainage: show any extension or buried run, the final outlet and who supplies, connects and verifies the pieces. If an existing line will be reused, make the base price or alternate explicit about confirming where it ends and whether it works.",
+          "Approvals: name who checks with the local authority before work affecting an easement, regulated area, public right-of-way or storm system. Charlotte’s stormwater guidance is a local example: it lists restrictions on illicit connections and discharges. Verify the requirements for the actual property."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Price the constraint, not a vague allowance"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose the new rear downspout would spill onto a patio that pitches back toward the house. Ask for one price to move the downspout to a corner with a verified route to a suitable outlet. If that will not work, ask for a separate price for routing the runoff past the patio, including any cutting, patching or restoration. Have both bidders show the same outlet assumption. If an outlet has not been verified, leave the affected work conditional rather than approving a buried pipe that might have nowhere to drain."
+      },
+      {
+        "type": "heading",
+        "text": "Put a completion check in the scope"
+      },
+      {
+        "type": "paragraph",
+        "text": "Before backfill or final restoration, agree who will document the buried route and connections and arrange any required inspection. At the walkthrough, verify each downspout connects to the agreed route, the outlet is visible or documented, and the disturbed surfaces are restored. Agree on a flow check with the installer and revisit the problem area after a meaningful rain if possible. A flow check can reveal an obvious blockage or wrong outlet, but it does not establish that a system can handle every storm."
+      },
+      {
+        "type": "callout",
+        "title": "Before you award the work",
+        "text": "Ask each bidder to finish this sentence on the same sketch: ‘Water from this roof section ends up here, and this person owns the connection.’ If either part is blank, get it priced before the work starts."
+      }
+    ],
+    "publishedAt": "2026-12-16T16:08:27.682Z"
   }
 ]
