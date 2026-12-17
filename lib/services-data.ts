@@ -793,7 +793,7 @@ const realtorServices: AvatarPageData = {
       slug: 'gc-grade-property-inspection',
       title: 'Inspection + GC Budget Report',
       summary: 'The flagship realtor product. A licensed inspector visits the property AND a licensed NC GC turns the findings into a 3-tier estimate: Mandatory (code/loan-killers, 5–7 day fix guarantee), High-ROI (2× return cosmetics), and Disclose & Skip (formatted as a quote so the seller can credit the buyer exactly). The deliverable that closes deals instead of opening fights.',
-      pain: 'Your buyer or seller needs more than a generic home inspection report. Inspectors legally cannot give cost ranges or repair quotes. Without those, the buyer panics, the negotiation tilts wrong, and the deal cracks during escrow.',
+      pain: 'Your buyer or seller needs more than a generic home inspection report. A standard North Carolina home inspection is not required to include estimated repair costs. Without those, the buyer panics, the negotiation tilts wrong, and the deal cracks during escrow.',
       outcome: 'Get the full inspection + a GC-grade 3-tier estimate: which items MUST be fixed (with a 5–7 day completion guarantee), which fixes have positive ROI, and which items to disclose with an exact credit quote. Built for closing deals, not opening fights.',
       details: ['Licensed inspector on-site visit', 'Standard home inspection report', '3-tier GC estimate: Mandatory / High-ROI / Disclose & Skip', '5–7 day fix guarantee on Mandatory tier items', 'Disclose & Skip items formatted as quote for buyer credit', 'Paste-ready Repair Request Language section', 'Statewide NC coverage'],
       included: ['Licensed inspector on-site visit', 'Full home inspection report (standard format)', 'GC analysis layer with 3-tier estimate format', '5–7 day Mandatory-fix speed guarantee (when Southern Cities handles the repairs)', 'Paste-ready Repair Request Language', 'Negotiation framing memo', 'Client-shareable PDF deliverable'],
@@ -808,7 +808,7 @@ const realtorServices: AvatarPageData = {
       turnaround: 'Standard 3–5 business days · Rush 24–48 hours · Mandatory-tier fixes guaranteed 5–7 days (when Southern Cities handles the repairs)',
       proofTitle: 'The inspection report that closes deals instead of opening fights',
       proofBody: 'Standard inspectors flag problems. This product flags problems AND prices them AND categorizes them as fix-now / fix-for-ROI / disclose-with-credit. No "consult a professional" — actionable estimates.',
-      why: 'A home inspector can tell you what is wrong but legally cannot tell you what it costs to fix. This adds the licensed-GC layer — real dollar ranges per item, a clear 3-tier action plan, and a 5–7 day fix guarantee on the must-do items. That is the gap it fills.',
+      why: 'A standard North Carolina home inspection identifies issues and is not required to include estimated repair costs. This adds the licensed-GC layer — real dollar ranges per item, a clear 3-tier action plan, and a 5–7 day fix guarantee on the must-do items. That is the gap it fills.',
     },
     {
       slug: 'negotiation-strategy-read',
