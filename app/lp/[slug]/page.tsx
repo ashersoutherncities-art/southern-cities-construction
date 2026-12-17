@@ -163,7 +163,7 @@ const COMPARISON_ROWS_REALTOR_INSPECTION_REVIEW: ComparisonRow[] = [
 ];
 
 const COMPARISON_ROWS_GC_GRADE_INSPECTION: ComparisonRow[] = [
-  { label: 'Standard home inspector', cost: '$400–700', time: '3–5 days', bias: 'Low — but legally cautioned from cost ranges', licensed: 'Inspector-licensed', highlight: false },
+  { label: 'Standard home inspector', cost: '$400–700', time: '3–5 days', bias: 'Low; repair estimates not required', licensed: 'Inspector-licensed', highlight: false },
   { label: 'Inspector + separate contractor estimate', cost: '$700–1,500 total', time: '7–14 days', bias: 'Mixed (contractor wants the job)', licensed: 'Sometimes', highlight: false },
   { label: 'Hire a GC for a property review', cost: '$800–2,000', time: '3–7 days', bias: 'Low', licensed: true, highlight: false },
   { label: 'Southern Cities — Inspection + GC Budget Report', cost: '$899 standard · $1,199 rush', time: '3–5 days · 24–48 hr rush', bias: 'None — flat fee', licensed: true, highlight: true },
