@@ -3732,5 +3732,111 @@
       }
     ],
     "publishedAt": "2026-12-16T16:08:27.682Z"
+  },
+  {
+    "slug": "keep-existing-house-subdivide-lot-north-carolina",
+    "title": "Keep the house and split the lot? What to check before ordering a plat",
+    "excerpt": "Test both the new lots and the lot you are keeping. A driveway, an existing garage, or a small frontage dedication can change what fits.",
+    "category": "Site Planning",
+    "audience": "Investors · Developers · Owners",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-17T16:36:35.062Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-1.jpg",
+    "status": "published",
+    "tags": [
+      "infill",
+      "subdivision",
+      "existing house",
+      "setbacks",
+      "due diligence",
+      "North Carolina"
+    ],
+    "takeaway": "Before ordering a final plat, ask the local reviewer to check each resulting lot, including the one with the existing house.",
+    "sources": [
+      {
+        "title": "North Carolina General Statutes § 160D-801: Subdivision regulation",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-801.html"
+      },
+      {
+        "title": "North Carolina General Statutes § 160D-802: Subdivision scope and exceptions",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_160D/GS_160D-802.html"
+      },
+      {
+        "title": "City of Albemarle: Subdivision applications and fees",
+        "url": "https://www.albemarlenc.gov/departments/planning-and-development-services/applications-fees"
+      },
+      {
+        "title": "City of Albemarle Code § 92.123: Sidewalks and pedestrian amenities",
+        "url": "https://codelibrary.amlegal.com/codes/albemarle/latest/albemarle_nc/0-0-0-27326"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "An existing house can make an infill deal attractive: keep the home and use the extra land for a new lot. The catch is that the new line affects both sides. A line that gives the new lot enough area might put the old porch too close to the boundary, cut across the driveway or leave a utility serving the house on land you intend to sell."
+      },
+      {
+        "type": "heading",
+        "text": "1. Put the existing improvements on the same drawing as the new lots"
+      },
+      {
+        "type": "paragraph",
+        "text": "Start with a boundary survey or ask a surveyor what is needed to prepare a concept sketch. Draw the existing house, attached porches, garage or carport, driveway, recorded easements and known service routes. Then draw proposed parcel lines and the planned new building footprints. Treat aerial images and online parcel maps as screening tools, not setback measurements."
+      },
+      {
+        "type": "list",
+        "items": [
+          "For the house lot, mark the closest distance from each existing improvement to the proposed new line.",
+          "For the new lot, label the street frontage, proposed access and setbacks from the correct reference lines.",
+          "Show any drive or utility that crosses a proposed boundary and flag it for easement and maintenance review."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "2. Test area and buildable space separately"
+      },
+      {
+        "type": "paragraph",
+        "text": "A lot can be large enough on paper and still have too little room for the proposed building once yard requirements, access, easements or overlays are taken into account. Conversely, a clear building footprint does not cure a minimum lot-area shortfall. Ask the zoning reviewer which use category applies and what counts toward lot area after planned dedications or other exclusions."
+      },
+      {
+        "type": "callout",
+        "title": "Illustrative example, not a zoning standard",
+        "text": "A concept lot has 5,100 square feet against a hypothetical 5,000-square-foot minimum. If 4 feet across 35 feet of frontage must be dedicated and removed from the lot, the rough deduction is 140 square feet, leaving 4,960. An easement instead of a dedication may leave the boundary unchanged; ask the reviewer how the area is counted and what may be built within the easement."
+      },
+      {
+        "type": "heading",
+        "text": "3. Price the work at the street and on both sides of the new line"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask whether the proposal triggers a sidewalk, frontage dedication, driveway work, separate utility connections or relocation of a service line. Albemarle, for example, has a sidewalk fee-in-lieu process for eligible projects. Ask whether a fee is available for the specific plan, what frontage the estimate covers and when payment is due. Do not budget the fee as a substitute for any easement or site-plan condition the city still requires."
+      },
+      {
+        "type": "paragraph",
+        "text": "In the estimate, separate work that serves the existing house from work that serves the new lot. If the house will be sold first or if there is an existing loan, confirm independently with the closing attorney and lender how the new lot lines, access and any lien release would be handled. A workable sketch is not a release of collateral."
+      },
+      {
+        "type": "heading",
+        "text": "4. Ask for a sketch review before paying for final drawings"
+      },
+      {
+        "type": "paragraph",
+        "text": "North Carolina law allows local subdivision regulations to provide for sketch or preliminary review in addition to final plat approval, and state law describes exceptions from subdivision regulation. Ask the local reviewer which process applies rather than assuming that a two-lot split is exempt or that a preliminary answer authorizes recording. Albemarle specifically encourages applicants to contact its subdivision administrator before preparing a plat or changing boundaries."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask which rule controls lot area, setbacks and frontage for each resulting lot.",
+          "Ask whether an existing improvement can remain as drawn and whether any frontage work or easement is required.",
+          "Get unresolved conditions and the applicable review path in writing, then have the surveyor revise the sketch and the estimator update the budget."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Use this as a preconstruction checklist. Local rules and property conditions vary; it is not a zoning determination, survey, or legal opinion."
+      }
+    ]
   }
 ]
