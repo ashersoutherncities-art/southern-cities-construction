@@ -3838,5 +3838,133 @@
         "text": "Use this as a preconstruction checklist. Local rules and property conditions vary; it is not a zoning determination, survey, or legal opinion."
       }
     ]
+  },
+  {
+    "slug": "topographic-survey-geotechnical-report-small-infill-north-carolina",
+    "title": "Topographic survey or geotechnical report? What to quote on a small NC infill site",
+    "excerpt": "A flat-looking lot can still hide costly drainage and soil problems. Find out what your surveyor already measured and write a comparable geotechnical quote request.",
+    "category": "Site Planning",
+    "audience": "Investors · Developers",
+    "readTime": "6 min read",
+    "publishedAt": "2026-12-18T16:33:52.987Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-4.jpg",
+    "status": "published",
+    "tags": [
+      "infill development",
+      "topographic survey",
+      "geotechnical report",
+      "sitework",
+      "North Carolina"
+    ],
+    "takeaway": "Reuse reliable elevation data where it answers the design question. Scope the subsurface investigation separately, and price follow-up testing separately from the initial report.",
+    "sources": [
+      {
+        "title": "North Carolina Board of Examiners for Engineers and Surveyors: surveying standards, 21 NCAC 56 .1605–.1606",
+        "url": "https://www.ncbels.org/wp-content/uploads/2023/03/21-NCAC-56-Board-Rules.pdf#page=35"
+      },
+      {
+        "title": "North Carolina Department of Transportation: Geotechnical Investigation and Recommendations Manual",
+        "url": "https://connect.ncdot.gov/resources/Geological/Documents/Geotechnical%20Investigation%20and%20Recommendations%20Manual.pdf"
+      },
+      {
+        "title": "Federal Highway Administration: Geotechnical Exploration and Testing for Pavements",
+        "url": "https://www.fhwa.dot.gov/engineering/geotech/pubs/05037/04a.cfm"
+      },
+      {
+        "title": "North Carolina Division of Public Health: On-Site Wastewater Program",
+        "url": "https://www.dph.ncdhhs.gov/programs/environmental-health/site-water-protection-branch/site-wastewater-program"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A site can look flat from the curb and still have almost no fall to a drainage outlet. The ground can look firm and still contain old fill under one end of a building. Elevations help answer the first question. A subsurface investigation helps answer the second. Neither tells you the answer to the other."
+      },
+      {
+        "type": "paragraph",
+        "text": "For a small infill project, the best first move is to ask the design team what decisions it needs to make and check what has already been measured. Then pay for the missing information, not a second copy of the same work."
+      },
+      {
+        "type": "heading",
+        "text": "Start with the boundary survey you already have"
+      },
+      {
+        "type": "paragraph",
+        "text": "A boundary plat may establish property lines, lot dimensions and depicted easements without enough elevation information to design the work. Ask the surveyor for the dates, coverage and elevations actually collected, the vertical datum or benchmark, and whether you can get a point file or CAD drawing along with the annotated sheet. The North Carolina Board’s standards distinguish vertical control from topographic mapping. Have the civil designer confirm that the data are current, compatible with the project and sufficient for the intended use."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Building pad: check existing grades at the corners and across the footprint, especially where the design might transition from cut to fill.",
+          "Parking and entrance: check the access connection, curb or pavement edge, and the points that control the transition to the aisle and stalls.",
+          "Drainage: check high and low points, visible flow paths, ditch lines and the possible discharge point. Have the design team confirm whether the outlet is usable and permitted.",
+          "Utilities: ask what structure and pipe elevations are needed and who is authorized to obtain them. Do not assume that the presence of a manhole establishes the elevation, capacity or availability of a connection."
+        ]
+      },
+      {
+        "type": "callout",
+        "title": "Ask for two prices only if both are useful",
+        "text": "First ask what usable information is already available. Then ask for the price and turnaround to collect the missing points. Get a broader topographic price if the designer needs contours across the site, off-site tie-ins or substantially more coverage. Spot elevations are not a substitute for the plan the reviewer or designer actually requires."
+      },
+      {
+        "type": "heading",
+        "text": "Give the geotechnical engineer the full footprint of the work"
+      },
+      {
+        "type": "paragraph",
+        "text": "Send the same dated site layout to each firm. Show the building footprints, parking, access and any retaining walls under consideration. Mark known fill or prior structures if you have evidence, and give the firm preliminary grading and foundation assumptions. Ask it to propose the investigation locations, depths, tests and report scope rather than insisting on a generic number of borings."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Building design: ask whether the report will address foundation bearing and settlement considerations, slab support, unsuitable material, observed water and any follow-up the structural designer may need.",
+          "Earthwork: ask for recommendations on site preparation, reuse of excavated material, suitable fill, compaction and inspection or testing.",
+          "Parking and access: ask whether the proposal covers pavement subgrade and recommendations for the type of parking and service-vehicle use contemplated. A foundation-only quote may not include this.",
+          "Commercial terms: distinguish mobilization, field exploration, lab work and report from construction-phase observations, density testing, retests, extra mobilizations and changed conditions."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "The North Carolina Department of Transportation’s investigation manual describes starting with the project scope, site history and reconnaissance. The Federal Highway Administration’s pavement guide explains why the subgrade deserves its own attention. Those are useful scoping references, not residential permit requirements or a universal testing prescription."
+      },
+      {
+        "type": "heading",
+        "text": "Compare the deliverables, not just the quote totals"
+      },
+      {
+        "type": "paragraph",
+        "text": "Suppose Quote A covers exploration and a report for a proposed building. Quote B also covers parking subgrade and has a separate allowance for earthwork testing. The two totals are not directly comparable. Ask Quote A to identify those exclusions and price them as alternates. Ask both firms what happens if the rig cannot get to a proposed location, encounters refusal or finds an unexpected fill condition."
+      },
+      {
+        "type": "paragraph",
+        "text": "Put investigation fees in preconstruction. Keep possible undercut, haul-off, imported fill, rock and groundwater handling visible as separate construction risks until the evidence is good enough to price them. Ask bidders to state what measurement and written authorization would trigger an extra cost. Do not convert a soil report into a guarantee that conditions between test locations will be identical."
+      },
+      {
+        "type": "heading",
+        "text": "A septic evaluation answers a third question"
+      },
+      {
+        "type": "paragraph",
+        "text": "If the project may rely on an on-site wastewater system, confirm the separate soil and site evaluation path with the local environmental health office or other authorized professional. A geotechnical report for footings or pavement does not establish septic suitability. If public sewer is the plan, verify availability and connection feasibility with the utility instead of assuming that a visible main proves service."
+      },
+      {
+        "type": "heading",
+        "text": "What to send before you buy more fieldwork"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Latest dated layout, property identifier and access notes.",
+          "Existing survey, elevations, benchmark and any known limits on accuracy or coverage.",
+          "Design questions: entrance transition, drainage outlet, building pad and parking subgrade.",
+          "Deliverables, turnaround, exclusions, separate allowances and the decision each item will support."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "That gives the surveyor, civil designer and geotechnical engineer the same project to work from. Use their findings to tighten the sitework estimate before treating allowances as firm bid numbers. Confirm the required survey, investigations and approvals with the design team and local reviewing authorities."
+      }
+    ]
   }
 ]
