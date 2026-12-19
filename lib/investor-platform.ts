@@ -477,22 +477,22 @@ const CO4: PlatformStage = {
   heroHeadlineHighlight: 'permit and compliance prayer',
   heroHeadlinePost: '. Keep daily control.',
   heroSubheadline:
-    'You or your PM run daily ops. Southern Cities pulls permits under our license, owns compliance, coordinates inspections, and provides the licensed-GC GC backing that makes the project legally executable. For experienced operators who want structure without giving up control. Performance guarantee: full refund if we cannot perform the GC backing at our standard. NC GC #107724.',
-  ctaLabel: 'Eliminate Permit Risk — Discuss',
+    'You or your PM run daily ops. Southern Cities pulls permits under our license, owns compliance, coordinates inspections, and provides licensed GC backing for the agreed scope. For experienced operators who want structure without giving up control. Performance guarantee: full refund if we cannot perform the GC backing at our standard. NC GC #107724.',
+  ctaLabel: 'Discuss Your Permit Path',
   ctaLabelMid: 'See How Investor-Led Build Works',
-  ctaLabelFinal: 'Eliminate Permit + Compliance Risk',
+  ctaLabelFinal: 'Discuss Permits and Compliance',
   nextStage: 'co5',
   bucket: 'Delivery',
   verb: 'DELIVER',
   promise:
-    'Eliminate permit and compliance risk on your build. Southern Cities pulls permits under licensed authority, owns compliance, coordinates local permit office and inspector visits, and provides the GC backing that makes the project legally executable — while you run daily ops.',
+    'Clarify who handles permits, inspections, and compliance before work starts. Southern Cities provides licensed GC services for the agreed scope and coordinates with the local permit office, while you run day-to-day operations.',
   refundMechanic:
-    'Performance guarantee: full refund of engagement fee if after planning we determine we cannot deliver GC GC backing for your project (permit path, compliance scope, or risk profile outside what we can underwrite). The refund trigger is Southern Cities’ call, not the buyer’s.',
+    'Performance guarantee: full refund of engagement fee if after planning we determine we cannot deliver GC backing for your project (permit path, compliance scope, or risk profile outside what we can underwrite). The refund trigger is Southern Cities’ call, not the buyer’s.',
   noBrainerMath: [
-    'Without the Investor-Led Build: investor cannot legally pull permits, sub work runs unlicensed, compliance risk sits on the investor.',
-    'With the Investor-Led Build: project is legally executable under licensed GC, local permit office and inspector visits coordinated, compliance risk transferred to Southern Cities.',
+    'Without a confirmed permit path: verify who may apply, whether a licensed general contractor is required, and who will handle inspections and compliance before work begins. North Carolina has limited exemptions; owning the property alone does not establish eligibility.',
+    'With the Investor-Led Build: we confirm the permit path and put each party’s responsibilities in writing before work starts.',
     'Engagement fee from $5,000 + 4% of project budget retainer = pricing scales with project, not flat.',
-    'Binary value: this is what makes the project legally possible at all.',
+    'Value: a defined permit and inspection process, with a licensed GC responsible for the agreed scope.',
   ],
   bonusStack: [
     { label: 'Permit pulls included (no markup on permit fees)' },
