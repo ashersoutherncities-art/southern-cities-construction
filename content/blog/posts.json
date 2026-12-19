@@ -3966,5 +3966,116 @@
         "text": "That gives the surveyor, civil designer and geotechnical engineer the same project to work from. Use their findings to tighten the sitework estimate before treating allowances as firm bid numbers. Confirm the required survey, investigations and approvals with the design team and local reviewing authorities."
       }
     ]
+  },
+  {
+    "slug": "temporary-construction-power-north-carolina-bid-checklist",
+    "title": "Temporary power on an NC jobsite: Price the setup, schedule the power-on",
+    "excerpt": "A temporary pole quote is not a power-on date. Match electrical bids by equipment, utility coordination, inspection, and removal before you schedule the crew.",
+    "category": "Project Management",
+    "audience": "Investors · Homeowners · Builders",
+    "readTime": "5 min read",
+    "publishedAt": "2026-12-19T16:23:55.322Z",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-4.jpg",
+    "status": "published",
+    "tags": [
+      "temporary power",
+      "electrical bids",
+      "construction scheduling",
+      "jobsite setup",
+      "North Carolina"
+    ],
+    "takeaway": "Confirm the service path with the utility and inspection office, price the full setup and removal, and schedule crews against energization, not pole installation.",
+    "sources": [
+      {
+        "title": "City of Shelby: Electric Service Terms and Conditions, Section 6",
+        "url": "https://files-backend.assets.thrillshare.com/documents/asset/uploaded_file/5769/Cos/7d5fd63a-d855-471f-a4bd-f3a6cde964bc/Fiscal-Year-2026-Fee-Schedule-Adopted.pdf?disposition=inline#page=53"
+      },
+      {
+        "title": "City of Shelby: Electric Department",
+        "url": "https://www.cityofshelby.com/page/electric"
+      },
+      {
+        "title": "North Carolina General Statutes § 143-143.2: Electric wiring and initial connection",
+        "url": "https://www.ncleg.gov/EnactedLegislation/Statutes/HTML/BySection/Chapter_143/GS_143-143.2.html"
+      },
+      {
+        "title": "North Carolina Office of State Fire Marshal: State electrical code and interpretations",
+        "url": "https://www.ncosfm.gov/codes/state-electrical-division/state-electrical-code-and-interpretations"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "A temporary pole can be standing on site and still have no power. The electrician’s install date, the inspection and release, and the utility’s energization are different milestones. If a framing crew needs electricity on its first day, the date that belongs on your schedule is when it can actually use it."
+      },
+      {
+        "type": "heading",
+        "text": "First, find out what service the site can use"
+      },
+      {
+        "type": "paragraph",
+        "text": "On a rehab, ask your electrician whether the existing service can stay safely in use for the planned work. If demolition, relocation, or the condition of the existing service rules that out, ask the serving utility and inspection office what they allow at that address: a separate temporary setup or, where approved, temporary use of part of the building’s service. Don’t assume an old meter or a nearby utility pole settles the question."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Give the utility the street address or parcel ID, a site sketch, and the dates you need temporary and permanent service.",
+          "Have your electrician describe what needs power and when. A crew running hand tools and a job needing drying equipment or equipment testing may need different setups.",
+          "Ask the utility to confirm the service point and proposed equipment location before buying or placing anything. Show the addition, driveway, grading limits and planned permanent service on the sketch.",
+          "Ask the inspection office which permit and inspection apply, who submits the request, and how the utility receives the release. Separate any approval to use temporary power from final approval to occupy the building."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Shelby is one example of why the address matters. For sites served by City Electric, its published temporary-service terms call for contacting Electric and Planning with a plat layout and note that the City may request a letter about permanent service. Overhead and underground areas have different placement rules. Have the City confirm the applicable terms, fees and location for your specific parcel; don’t carry Shelby’s rules over to another provider."
+      },
+      {
+        "type": "heading",
+        "text": "Ask for three prices, not just an install price"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Setup: equipment supplied or rented, electrician labor, permit costs, inspection coordination and what happens if a return visit is needed.",
+          "Use: who opens and pays the utility account, what deposits or connection charges are separate, what rent or usage charges recur and how long the quote assumes the setup stays.",
+          "Removal and transition: who requests the disconnect, removes or returns equipment and repairs disturbed areas; keep permanent service work separate unless the bid expressly includes it."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "A quote that includes the equipment but excludes the account, rental period, or removal may be perfectly fine. It just isn’t comparable to a quote that includes them. Put the same assumed duration in each request and ask bidders to mark each item included, excluded or priced separately. Keep refundable deposits visible in the cash schedule without treating them as permanent costs."
+      },
+      {
+        "type": "heading",
+        "text": "Put four dates on the schedule"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Location and service confirmed: identify the utility contact, service request number and any remaining prerequisites.",
+          "Electrician install complete: confirm the actual date and who requests the inspection.",
+          "Inspection passed and release received: have the responsible party confirm the outcome and verify the utility has what it needs.",
+          "Utility energization and site handoff: confirm the power is usable for the planned load before releasing a crew that depends on it."
+        ]
+      },
+      {
+        "type": "callout",
+        "text": "If the electrician can install Tuesday but the utility has not given a power-on date, Tuesday is an installation milestone. Keep the dependent crew tentative until energization is coordinated or the team has an approved backup.",
+        "title": "An install date is not a power-on date"
+      },
+      {
+        "type": "heading",
+        "text": "A bid request you can use"
+      },
+      {
+        "type": "paragraph",
+        "text": "Please price temporary construction power for this address. Show the equipment, labor, permit and inspection coordination, utility charges or deposits we pay separately, recurring charges, and disconnect and removal. Identify who owns each handoff and give your earliest install date separately from any utility date. List what you need from us and what you need the utility or inspector to confirm."
+      },
+      {
+        "type": "paragraph",
+        "text": "This is for scope and scheduling, not electrical design. Have the electrician, serving utility and local inspection office confirm the approved setup before work or energization."
+      }
+    ]
   }
 ]
