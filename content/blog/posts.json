@@ -4077,5 +4077,102 @@
         "text": "This is for scope and scheduling, not electrical design. Have the electrician, serving utility and local inspection office confirm the approved setup before work or energization."
       }
     ]
+  },
+  {
+    "slug": "townhome-water-meters-tap-fees-budget-north-carolina",
+    "title": "Water meters and tap fees: How to budget a small NC townhome project",
+    "excerpt": "Before pricing four townhomes, confirm what each lot can connect to, who installs each segment, and which fees are billed per service.",
+    "category": "Estimating",
+    "audience": "Investors · Developers · Builders",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-4.jpg",
+    "status": "published",
+    "tags": [
+      "townhomes",
+      "water meters",
+      "tap fees",
+      "infill development",
+      "North Carolina"
+    ],
+    "takeaway": "Get a written service layout and itemized utility quote before treating water service as a single per-unit allowance.",
+    "sources": [
+      {
+        "title": "Charlotte Water: New residential service installations",
+        "url": "https://www.charlottenc.gov/water/Commercial-Development/New-Connection-Installations/New-Residential-Install"
+      },
+      {
+        "title": "Charlotte Water: Rates and fees",
+        "url": "https://www.charlottenc.gov/water/Pay-your-Bill/Rates-Fees"
+      },
+      {
+        "title": "Charlotte Water: Water and sewer design manual",
+        "url": "https://www.charlottenc.gov/water/Commercial-Development/Development-Design-Standards/Latest-Design-Manual"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "Four townhomes don’t automatically mean four new taps, and a water main in the street doesn’t establish where those homes can connect. Before you price the project, get the utility to review the proposed lots, the meter locations, and the path from the street to each home. Then ask the plumber and site contractor to bid against that same drawing."
+      },
+      {
+        "type": "heading",
+        "text": "Price the ownership layout, not just the floor plan"
+      },
+      {
+        "type": "paragraph",
+        "text": "Tell the utility whether you plan to sell the homes on separate lots or keep them under one owner. Show the proposed lot lines, driveways, shared access, any existing meter, and the location of each building connection. Ask what service and meter arrangements the utility will accept, where its ownership ends, and who owns and maintains anything shared. A master meter with private submetering, where allowed, is not the same as a separate utility account for each home."
+      },
+      {
+        "type": "list",
+        "items": [
+          "Ask whether the existing tap or meter can be reused and for which lot. Keep it out of your savings estimate until the utility approves reuse and verifies size and location.",
+          "Have the design team check meter access and clashes with driveway pads, retaining walls, landscaping, and other utilities while the site plan is still easy to change.",
+          "If any private line crosses a proposed lot line, have your design and legal teams confirm the access, maintenance and easement arrangements before the plat and buyer documents are finalized."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Ask for three separate numbers"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Utility charges: ask for a written breakdown of water connection charges, any water or sewer system development charges, meter charges, and any applicable credits, deposits or account fees. Ask which are per meter, per service, or project-wide, and when each is due.",
+          "Public-side construction: confirm who supplies the meter assembly and builds the connection and service lateral. If a main extension, road crossing or pavement restoration is needed, ask who designs, permits, installs and pays for it.",
+          "Private-side construction: have bidders trace their scope from the utility handoff to each building. Separate pipe and fittings, trenching, testing, backfill and surface restoration. Identify whether the plumbing or site bid carries each line item so it is not missed or bought twice."
+        ]
+      },
+      {
+        "type": "paragraph",
+        "text": "Charlotte Water is one example of why those lines should stay separate. Its published residential scope describes where the utility-side water lateral ends and includes the meter assembly. Its rate schedule lists water connection, water system development and sewer system development charges separately. Use the serving utility’s actual scope and fees, not Charlotte’s fee table for a different city, and verify whether your project qualifies for the ordinary residential installation process."
+      },
+      {
+        "type": "heading",
+        "text": "Build a service schedule one lot at a time"
+      },
+      {
+        "type": "paragraph",
+        "text": "For each home, record the lot and proposed address, approved service and meter arrangement, connection point, utility fee, private-side bid and the person responsible for each next step. Add a separate row for anything shared. If there’s an existing house staying on the original parcel, give it a row too. Check that its service remains usable after the new lots and trenches are laid out."
+      },
+      {
+        "type": "callout",
+        "text": "If the current budget says only ‘water taps × 4,’ treat that number as an allowance. Turn it into a confirmed line item only after the serving utility identifies the services and fees and the contractors identify their installation limits.",
+        "title": "Budget allowance or verified cost?"
+      },
+      {
+        "type": "heading",
+        "text": "Schedule for usable service, not just an approved application"
+      },
+      {
+        "type": "paragraph",
+        "text": "Ask what starts the installation clock: an accepted application, payment, recorded lots or assigned addresses, a cleared and staked site, or something else. Keep the utility’s work date, the contractor’s private-side connection date, and service availability separate. Record fees when they are actually due, then check whether your lender reimburses them and at which draw. Don’t assume the utility and lender use the same timing."
+      },
+      {
+        "type": "paragraph",
+        "text": "Sewer needs its own review even if the water layout looks straightforward. Confirm sewer availability, the connection point, and capacity with the serving utility, and use the site designer’s elevations to check the proposed route. This guide is a budgeting checklist, not a utility approval or a site-specific design."
+      }
+    ],
+    "publishedAt": "2026-12-20T16:24:08.896Z"
   }
 ]
