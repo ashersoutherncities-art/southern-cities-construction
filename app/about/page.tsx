@@ -58,6 +58,26 @@ export default function AboutPage() {
           </div>
         </section>
 
+        <section className="im-paper" aria-labelledby="property-ownership-value">
+          <div className="im-container im-section">
+            <p className="im-eyebrow">What we believe</p>
+            <h2 id="property-ownership-value" className="im-h2 mt-4 text-[2rem] sm:text-[2.75rem] max-w-3xl">
+              Democratize access to wealth through real property.
+            </h2>
+            <p className="im-body mt-6 max-w-2xl text-lg">
+              Southern Cities Enterprises believes more people should be able to build wealth through property,
+              including the property they already own. At Southern Cities Construction, that means helping owners
+              understand what might be buildable, what it could cost, and whether the work makes sense
+              before they commit.
+            </p>
+            <p className="im-body mt-4 max-w-2xl text-lg">
+              Sometimes that starts with improving one property. When neighboring owners both choose to explore
+              an option, it can also mean evaluating what their lots could support together. Either way,
+              the goal is to weigh the costs and risks alongside the potential benefit.
+            </p>
+          </div>
+        </section>
+
         <section className="im-band">
           <div className="im-container im-section">
             <FounderStory
