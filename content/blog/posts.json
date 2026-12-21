@@ -4174,5 +4174,90 @@
       }
     ],
     "publishedAt": "2026-12-20T16:24:08.896Z"
+  },
+  {
+    "slug": "sidewalk-fee-in-lieu-albemarle-north-carolina",
+    "title": "Build the sidewalk or pay a fee? A budget checklist for Albemarle infill",
+    "excerpt": "A sidewalk fee may change what you build, but not what you need to reserve on the site. Price both paths before finalizing the plat.",
+    "category": "Estimating",
+    "audience": "Investors · Developers · Builders",
+    "readTime": "5 min read",
+    "author": "Southern Cities Construction",
+    "coverImage": "/project-real-4.jpg",
+    "status": "published",
+    "tags": [
+      "sidewalks",
+      "fee in lieu",
+      "Albemarle",
+      "infill development",
+      "sitework"
+    ],
+    "takeaway": "Carry two budgets until the City approves one: sidewalk construction or fee in lieu plus any work and easements that remain.",
+    "sources": [
+      {
+        "title": "City of Albemarle Code § 92.123: Sidewalks and pedestrian amenities",
+        "url": "https://codelibrary.amlegal.com/codes/albemarle/latest/albemarle_nc/0-0-0-27326"
+      },
+      {
+        "title": "City of Albemarle: Subdivisions and land development",
+        "url": "https://www.albemarlenc.gov/departments/planning-and-development-services/subdivisions-land-development"
+      },
+      {
+        "title": "City of Albemarle: Applications and fees",
+        "url": "https://www.albemarlenc.gov/departments/planning-and-development-services/applications-fees"
+      }
+    ],
+    "content": [
+      {
+        "type": "paragraph",
+        "text": "When a reviewer says you may be able to pay a sidewalk fee instead of building the walk, don’t erase the sidewalk from the plan. On a tight infill parcel, where the sidewalk goes can matter as much as what it costs. A fee can replace the installation obligation once approved and paid, while the plan still needs to leave room for a future walk."
+      },
+      {
+        "type": "heading",
+        "text": "Separate the plat review from the building approval"
+      },
+      {
+        "type": "paragraph",
+        "text": "Albemarle’s sidewalk ordinance distinguishes minor and exempt subdivisions before development from the point when development occurs. Getting a minor plat reviewed does not by itself establish that new buildings are exempt. Bring the same drawing to subdivision review and site-plan review: existing public right-of-way, proposed lots, driveways, any shared parcel, and the proposed sidewalk alignment. Ask staff which frontage the requirement covers, whether any existing walk counts, and which approval carries the condition."
+      },
+      {
+        "type": "heading",
+        "text": "How Albemarle’s fee option works"
+      },
+      {
+        "type": "paragraph",
+        "text": "Section 92.123(H) includes residential developments with fewer than ten lots along an existing public right-of-way among the projects that can use this option, subject to approval. The owner first gets a site plan approved that shows a compliant sidewalk. The owner then applies to pay instead of installing it, using a market-rate installation estimate or the Public Works Director’s estimate. Public Works can approve or revise that estimate. Once the application is approved, the fee is 75% of the approved installation cost. Ask for the written amount and due milestone before you set the draw schedule; the code ties payment to development completion and the issuance of occupancy certificates and other permits."
+      },
+      {
+        "type": "callout",
+        "title": "An example, not a price quote",
+        "text": "If the City approves a $12,000 installation estimate, the fee would be $9,000. A $3,000 difference is not yet project savings: compare any costs that remain under the fee option, including survey or easement work, and use actual contractor numbers for the build option."
+      },
+      {
+        "type": "heading",
+        "text": "Price the two options against the same plan"
+      },
+      {
+        "type": "list",
+        "items": [
+          "Build it now: get a takeoff by frontage segment. Ask the bidder to price slab and base, excavation and grading, ramps or driveway interfaces where required, and affected drainage, utility or pavement restoration. Identify exclusions and who carries them.",
+          "Pay the fee: break out the approved fee, any required survey or recording work, and the driveway, grading or utility work still needed on the approved site. Do not count the omitted walk twice, once in sitework and again in the fee line.",
+          "Show the timing: for each option, record when cash must leave the project, what inspection or document releases the next milestone, and whether the lender treats that cost as reimbursable."
+        ]
+      },
+      {
+        "type": "heading",
+        "text": "Check what the future sidewalk does to the lot layout"
+      },
+      {
+        "type": "paragraph",
+        "text": "A sidewalk alignment, an easement, a right-of-way dedication, and a building setback describe different things. Under Albemarle’s fee program, owners still have to keep the approved location clear and provide recorded easements for designated sidewalk areas on their property. Have the surveyor show the exact strip and label it. If a lot barely meets minimum area, get the City’s written answer on whether that strip counts before locking the lot lines. Also check the strip against parking depth, driveway grades and utility locations."
+      },
+      {
+        "type": "paragraph",
+        "text": "At the pre-submittal meeting, ask for four answers you can put straight into the estimate: the frontage to price, the alignment or easement to show, the approved amount or estimate method, and the date or milestone that triggers payment. Use Albemarle’s rule only for Albemarle, and verify a different municipality’s requirements separately. This is a budgeting checklist, not a site approval."
+      }
+    ],
+    "publishedAt": "2026-12-21T16:51:54.222Z"
   }
 ]
