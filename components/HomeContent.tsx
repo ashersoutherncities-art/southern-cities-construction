@@ -207,16 +207,15 @@ export default function HomeContent({ reviews, ratingBadge }: { reviews: ReactNo
             Your <span className="p-gradient-text">construction department</span> for real estate investing.
           </h1>
           <p className="im-body im-body--on-dark mt-6 max-w-2xl text-lg sm:text-xl">
-            Screen the deal, get a licensed GC&rsquo;s read on it, price the rehab, put it out to bid,
-            and get it built &mdash; without hiring a construction team of your own.
-            <span className="text-white font-semibold"> Most GCs won&rsquo;t review a deal you don&rsquo;t own yet. We will.</span>
+            Get a construction budget and scope before you buy, or bring us your plans for estimating, bid comparison and preconstruction.
+            <span className="text-white font-semibold"> We review projects remotely nationwide and provide licensed general contracting in North Carolina.</span>
           </p>
           <div className="mt-10 flex flex-wrap gap-4">
             <Link href="/lp/rehab-budget-range-execution-risk-snapshot" className="im-btn im-btn--primary">
               Analyze a deal &rarr;
             </Link>
-            <Link href="/deal-pack" className="im-btn im-btn--ghost-on-dark">
-              See the Deal Pack
+            <Link href={CONSULTATION_CTA_HREF} className="im-btn im-btn--ghost-on-dark">
+              Discuss Preconstruction
             </Link>
           </div>
           <div className="p-trust-row mt-10">
